@@ -2,11 +2,14 @@
 
 import { useEffect, useRef, useState } from "react"
 import Image from "next/image"
-import { ArrowUpRight, FolderKanban, X } from "lucide-react"
-import { Badge } from "@/components/ui/badge"
+import { ArrowRight, ArrowUpRight, Check, ChevronDown, FolderKanban, X } from "lucide-react"
+import { TechBadge, techLogos } from "@/components/ui/tech-badge"
 import { BlurFade } from "@/components/ui/blur-fade"
 import { GithubIcon } from "@/components/ui/social-icons"
+import { dataIcons } from "@/lib/icons"
 import type { PortfolioJSON, Project } from "@/types/portfolio"
+
+const navbarHeight = 72
 
 function assetPath(path: string) {
   return path.replace(/^\.\//, "/")
@@ -40,11 +43,14 @@ interface PortfolioProps {
 
 export default function Portfolio({ data }: PortfolioProps) {
   const { portfolio } = data
+  const logoOf = techLogos(data.skills)
   const [active, setActive] = useState("all")
   const [visibleCount, setVisibleCount] = useState(9)
   const [selected, setSelected] = useState<Project | null>(null)
   const dialogRef = useRef<HTMLDivElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
+  const filterSentinelRef = useRef<HTMLDivElement>(null)
+  const [filterStuck, setFilterStuck] = useState(false)
 
   const filtered =
     active === "all"
@@ -55,6 +61,17 @@ export default function Portfolio({ data }: PortfolioProps) {
 
   const categoryLabel = (category: string) =>
     portfolio.categories.find((item) => item.filter === category)?.label ?? category
+
+  useEffect(() => {
+    const sentinel = filterSentinelRef.current
+    if (!sentinel) return
+    const observer = new IntersectionObserver(
+      ([entry]) => setFilterStuck(!entry.isIntersecting && entry.boundingClientRect.top < navbarHeight),
+      { rootMargin: `-${navbarHeight}px 0px 0px 0px` },
+    )
+    observer.observe(sentinel)
+    return () => observer.disconnect()
+  }, [])
 
   useEffect(() => {
     const syncCategory = () => {
@@ -113,23 +130,23 @@ export default function Portfolio({ data }: PortfolioProps) {
 
   return (
     <>
-      <section id="portfolio" className="section-block border-b border-border">
+      <section id="portfolio" className="section-block">
         <div className="site-container">
           <BlurFade inView className="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-end">
             <div>
               <p className="eyebrow mb-4">Portofolio</p>
-              <h2 className="section-title">Sistem production, bukan sekadar demo.</h2>
+              <h2 className="section-title">Proyek yang pernah saya kerjakan.</h2>
             </div>
             <div>
               <p className="section-copy">
-                Aplikasi bisnis, commerce, SaaS, integrasi API, dan infrastruktur yang dirancang, dibangun, serta dioperasikan untuk kebutuhan nyata.
+                Aplikasi bisnis, e-commerce, SaaS, integrasi API, dan infrastruktur server.
               </p>
               {portfolio.github_url ? (
                 <a
                   href={portfolio.github_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="focus-ring mt-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-primary hover:underline"
+                  className="focus-ring mt-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-highlight-ink hover:underline"
                 >
                   <GithubIcon className="size-4" aria-hidden="true" />
                   Lihat GitHub
@@ -138,16 +155,27 @@ export default function Portfolio({ data }: PortfolioProps) {
               ) : null}
             </div>
           </BlurFade>
+        </div>
 
-          <div className="mt-12 overflow-x-auto border-y border-border py-3 lg:sticky lg:top-18 lg:z-30 lg:bg-background" aria-label="Filter proyek">
-            <div className="flex min-w-max gap-2">
+        <div ref={filterSentinelRef} className="mt-12 h-px" aria-hidden="true" />
+        <div
+          className={`border-y border-border py-2 transition-[padding,background-color,border-color] duration-200 ease-out lg:sticky lg:top-18 lg:z-30 ${
+            filterStuck ? "lg:border-t-transparent lg:bg-background lg:py-1" : ""
+          }`}
+          aria-label="Filter proyek"
+        >
+          <div className="site-container overflow-x-auto">
+            <div className="flex min-w-max gap-1">
               {portfolio.categories.map((category) => {
                 const selectedCategory = active === category.filter
+                const Icon = dataIcons[category.icon]
                 return (
                   <button
                     key={category.filter}
                     type="button"
                     onClick={() => {
+                      const sentinel = filterSentinelRef.current
+                      if (sentinel) window.scrollTo({ top: sentinel.getBoundingClientRect().bottom + window.scrollY - navbarHeight })
                       if (selectedCategory) return
                       const url = new URL(window.location.href)
                       if (category.filter === "all") url.searchParams.delete("category")
@@ -157,19 +185,22 @@ export default function Portfolio({ data }: PortfolioProps) {
                       setVisibleCount(9)
                     }}
                     aria-pressed={selectedCategory}
-                    className={`focus-ring min-h-10 rounded-md px-3 text-sm font-medium transition-colors duration-200 ${
+                    className={`focus-ring inline-flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium transition-[color,background-color,min-height,font-size] duration-200 ease-out ${filterStuck ? "lg:min-h-9 lg:text-[0.8125rem]" : ""} ${
                       selectedCategory
                         ? "bg-foreground text-background"
                         : "text-muted-foreground hover:bg-secondary hover:text-foreground"
                     }`}
                   >
+                    {Icon ? <Icon className="size-4 shrink-0" aria-hidden="true" /> : null}
                     {category.label}
                   </button>
                 )
               })}
             </div>
           </div>
+        </div>
 
+        <div className={`site-container transition-[padding] duration-200 ease-out ${filterStuck ? "lg:pt-4" : ""}`}>
           <BlurFade inView delay={0.08} className="mt-10">
             <div id="project-grid" className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
               {visibleProjects.map((project) => (
@@ -180,14 +211,14 @@ export default function Portfolio({ data }: PortfolioProps) {
                     aria-haspopup="dialog"
                     className="focus-ring flex h-full w-full flex-col rounded-lg text-left"
                   >
-                    <div className="w-full overflow-hidden rounded-lg border border-border bg-card">
+                    <div className="w-full overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-shadow duration-200 group-hover:shadow-md">
                       <ProjectVisual
                         project={project}
                         className="aspect-video w-full object-cover object-top transition-opacity duration-200 group-hover:opacity-90"
                       />
                     </div>
                     <div className="flex w-full flex-1 flex-col pt-4">
-                      <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+                      <p className="text-sm font-medium text-highlight-ink">
                         {categoryLabel(project.category)}
                       </p>
                       <h3 className="mt-2 text-lg font-semibold leading-snug text-balance">{project.title}</h3>
@@ -199,9 +230,7 @@ export default function Portfolio({ data }: PortfolioProps) {
                       </p>
                       <div className="mt-4 flex flex-wrap items-center gap-1.5">
                         {project.technologies.slice(0, 4).map((technology) => (
-                          <Badge key={technology} variant="outline" className="h-auto rounded-sm bg-transparent px-2 py-1 text-xs font-normal text-muted-foreground">
-                            {technology}
-                          </Badge>
+                          <TechBadge key={technology} name={technology} logo={logoOf(technology)} />
                         ))}
                         {project.technologies.length > 4 ? (
                           <span className="px-1 text-xs text-muted-foreground">
@@ -209,9 +238,9 @@ export default function Portfolio({ data }: PortfolioProps) {
                           </span>
                         ) : null}
                       </div>
-                      <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-primary">
+                      <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-highlight-ink">
                         Lihat detail
-                        <ArrowUpRight className="size-4" aria-hidden="true" />
+                        <ArrowRight className="size-4" aria-hidden="true" />
                       </span>
                     </div>
                   </button>
@@ -225,9 +254,10 @@ export default function Portfolio({ data }: PortfolioProps) {
                 type="button"
                 onClick={() => setVisibleCount((count) => count + 9)}
                 aria-controls="project-grid"
-                className="focus-ring inline-flex min-h-11 items-center justify-center rounded-lg border border-border px-5 py-2.5 text-sm font-semibold transition-colors duration-200 hover:border-primary hover:text-primary"
+                className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-semibold transition-colors duration-200 hover:border-highlight-ink hover:text-highlight-ink"
               >
                 Tampilkan {Math.min(9, remaining)} proyek lagi
+                <ChevronDown className="size-4" aria-hidden="true" />
               </button>
               <p aria-live="polite" className="mt-2 text-xs text-muted-foreground">
                 {visibleProjects.length} dari {filtered.length} proyek
@@ -255,7 +285,7 @@ export default function Portfolio({ data }: PortfolioProps) {
             className="portfolio-dialog relative flex max-h-[calc(100svh-1.5rem)] w-full max-w-3xl flex-col overflow-hidden rounded-xl sm:max-h-[calc(100svh-3rem)]"
           >
             <div className="flex shrink-0 items-center justify-between border-b border-border px-5 py-3 sm:px-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+              <p className="text-sm font-medium text-highlight-ink">
                 {categoryLabel(selected.category)}
               </p>
               <button
@@ -283,10 +313,11 @@ export default function Portfolio({ data }: PortfolioProps) {
 
                 {selected.responsibilities?.length ? (
                   <div className="mt-6">
-                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em]">Kontribusi Utama</h4>
+                    <h4 className="text-sm font-semibold">Kontribusi Utama</h4>
                     <ul className="mt-2 divide-y divide-border border-y border-border">
                       {selected.responsibilities.map((responsibility) => (
-                        <li key={responsibility} className="py-2.5 text-sm leading-relaxed text-muted-foreground">
+                        <li key={responsibility} className="flex gap-3 py-2.5 text-sm leading-relaxed text-muted-foreground">
+                          <Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden="true" />
                           {responsibility}
                         </li>
                       ))}
@@ -295,12 +326,10 @@ export default function Portfolio({ data }: PortfolioProps) {
                 ) : null}
 
                 <div className="mt-6">
-                  <h4 className="text-xs font-semibold uppercase tracking-[0.12em]">Teknologi</h4>
+                  <h4 className="text-sm font-semibold">Teknologi</h4>
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     {selected.technologies.map((technology) => (
-                      <Badge key={technology} variant="outline" className="h-auto rounded-sm bg-transparent px-2 py-1 text-xs font-normal text-muted-foreground">
-                        {technology}
-                      </Badge>
+                      <TechBadge key={technology} name={technology} logo={logoOf(technology)} />
                     ))}
                   </div>
                 </div>
@@ -310,7 +339,7 @@ export default function Portfolio({ data }: PortfolioProps) {
                     href={selected.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="focus-ring mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition-colors duration-200 hover:bg-primary/90"
+                    className="focus-ring mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-highlight px-4 py-3 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
                   >
                     Buka Proyek
                     <ArrowUpRight className="size-4" aria-hidden="true" />

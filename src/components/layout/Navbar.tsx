@@ -1,7 +1,6 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import Image from "next/image"
 import { Menu, Moon, Sun, X } from "lucide-react"
 
 const navItems = [
@@ -14,11 +13,50 @@ const navItems = [
 ]
 
 const sectionIds = ["home", "about", "services", "clients", "resume", "skills", "portfolio", "contact"]
+const navbarHeight = 72
+
+const heroSkyStops: [number, string][] = [
+  [0, "--sky-0"],
+  [0.11, "--sky-1"],
+  [0.22, "--sky-2"],
+  [0.42, "--sky-3"],
+  [0.63, "--sky-4"],
+  [0.84, "--sky-5"],
+  [1, "--sky-6"],
+]
+
+const heroFadeStops: [number, number][] = [
+  [0, 0],
+  [0.5, 0],
+  [0.63, 0.12],
+  [0.79, 0.45],
+  [0.92, 0.82],
+  [1, 1],
+]
+
+function segmentAt<T>(stops: [number, T][], position: number) {
+  const x = Math.min(1, Math.max(0, position))
+  const end = Math.max(1, stops.findIndex(([stop]) => stop >= x))
+  const [startStop, from] = stops[end - 1]
+  const [endStop, to] = stops[end]
+  return { from, to, t: (x - startStop) / (endStop - startStop) }
+}
+
+function heroColorAt(position: number, fadePosition: number) {
+  const sky = segmentAt(heroSkyStops, position)
+  const fade = segmentAt(heroFadeStops, fadePosition)
+  const fadeAmount = fade.from + (fade.to - fade.from) * fade.t
+  const skyColor = `color-mix(in srgb, var(${sky.from}), var(${sky.to}) ${(sky.t * 100).toFixed(1)}%)`
+  return `color-mix(in oklab, ${skyColor}, var(--page-bg) ${(fadeAmount * 100).toFixed(1)}%)`
+}
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [active, setActive] = useState("home")
   const [isDark, setIsDark] = useState(true)
+  const [scrolled, setScrolled] = useState(false)
+  const [overHero, setOverHero] = useState(true)
+  const [heroColor, setHeroColor] = useState<string>()
 
   useEffect(() => {
     const frame = window.requestAnimationFrame(() => {
@@ -29,6 +67,15 @@ export default function Navbar() {
 
   useEffect(() => {
     const onScroll = () => {
+      setScrolled(window.scrollY > 8)
+      const hero = document.getElementById("home")
+      const middle = window.scrollY + navbarHeight / 2
+      if (hero && middle < hero.offsetTop + hero.offsetHeight) {
+        const fadeHeight = hero.querySelector<HTMLElement>(".hero-fade")?.offsetHeight ?? 1
+        const fadeStart = hero.offsetTop + hero.offsetHeight - fadeHeight
+        setHeroColor(heroColorAt((middle - hero.offsetTop) / hero.offsetHeight, (middle - fadeStart) / fadeHeight))
+      }
+      setOverHero(Boolean(hero && middle < hero.offsetTop + hero.offsetHeight))
       for (const id of [...sectionIds].reverse()) {
         const element = document.getElementById(id)
         if (element && window.scrollY >= element.offsetTop - 120) {
@@ -51,19 +98,19 @@ export default function Navbar() {
   }
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 ${
+        !(scrolled || mobileOpen)
+          ? "hero-sky bg-transparent"
+          : overHero
+            ? "hero-sky"
+            : "bg-background transition-colors duration-200"
+      }`}
+      style={(scrolled || mobileOpen) && overHero ? { backgroundColor: heroColor } : undefined}
+    >
       <nav className="site-container" aria-label="Navigasi utama">
         <div className="flex h-18 items-center justify-between gap-6">
-          <a
-            href="#home"
-            className="focus-ring inline-flex items-center gap-3 rounded-lg"
-            onClick={() => setMobileOpen(false)}
-          >
-            <Image src="/icon.svg" alt="" width={36} height={36} className="size-9 shrink-0" />
-            <span className="text-sm font-semibold tracking-tight">Muhammad Syarif</span>
-          </a>
-
-          <ul className="hidden items-center gap-1 lg:flex">
+          <ul className="-ml-3 hidden items-center gap-1 lg:flex">
             {navItems.map((item) => {
               const isActive = active === item.href.slice(1)
               return (
@@ -73,7 +120,7 @@ export default function Navbar() {
                     aria-current={isActive ? "location" : undefined}
                     className={`focus-ring block rounded-md px-3 py-2 text-sm font-medium transition-colors duration-200 ${
                       isActive
-                        ? "bg-secondary text-foreground"
+                        ? "bg-highlight text-highlight-foreground"
                         : "text-muted-foreground hover:bg-secondary hover:text-foreground"
                     }`}
                   >
@@ -95,7 +142,7 @@ export default function Navbar() {
             </button>
             <a
               href="#contact"
-              className="focus-ring rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors duration-200 hover:bg-primary/90"
+              className="focus-ring rounded-lg bg-highlight px-4 py-2.5 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
             >
               Diskusi Proyek
             </a>
@@ -106,14 +153,14 @@ export default function Navbar() {
             onClick={() => setMobileOpen((open) => !open)}
             aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
             aria-expanded={mobileOpen}
-            className="focus-ring flex size-11 items-center justify-center rounded-lg border border-border transition-colors duration-200 hover:bg-secondary lg:hidden"
+            className="focus-ring ml-auto flex size-11 items-center justify-center rounded-lg border border-border transition-colors duration-200 hover:bg-secondary lg:hidden"
           >
             {mobileOpen ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
           </button>
         </div>
 
         {mobileOpen ? (
-          <div className="border-t border-border py-4 lg:hidden">
+          <div className="py-4 lg:hidden">
             <ul className="grid gap-1">
               {navItems.map((item) => {
                 const isActive = active === item.href.slice(1)
@@ -124,7 +171,7 @@ export default function Navbar() {
                       aria-current={isActive ? "location" : undefined}
                       onClick={() => setMobileOpen(false)}
                       className={`focus-ring block rounded-lg px-3 py-3 text-sm font-medium transition-colors duration-200 ${
-                        isActive ? "bg-secondary text-foreground" : "text-muted-foreground hover:bg-secondary hover:text-foreground"
+                        isActive ? "bg-highlight text-highlight-foreground" : "text-muted-foreground hover:bg-secondary hover:text-foreground"
                       }`}
                     >
                       {item.label}
@@ -133,7 +180,7 @@ export default function Navbar() {
                 )
               })}
             </ul>
-            <div className="mt-3 flex gap-2 border-t border-border pt-3">
+            <div className="mt-3 flex gap-2 pt-3">
               <button
                 type="button"
                 onClick={toggleTheme}
@@ -145,7 +192,7 @@ export default function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="focus-ring flex flex-1 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground"
+                className="focus-ring flex flex-1 items-center justify-center rounded-lg bg-highlight px-4 text-sm font-semibold text-highlight-foreground"
               >
                 Diskusi Proyek
               </a>

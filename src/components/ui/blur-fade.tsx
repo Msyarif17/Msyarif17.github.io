@@ -11,8 +11,8 @@ interface BlurFadeProps {
 }
 
 const variants: Variants = {
-  hidden: { opacity: 0, y: 6, filter: "blur(4px)" },
-  visible: { opacity: 1, y: 0, filter: "blur(0px)" },
+  hidden: { opacity: 0, y: 12 },
+  visible: { opacity: 1, y: 0 },
 }
 
 export function BlurFade({ children, className, delay = 0, inView = false }: BlurFadeProps) {
@@ -23,10 +23,11 @@ export function BlurFade({ children, className, delay = 0, inView = false }: Blu
   return (
     <motion.div
       ref={ref}
-      initial={reducedMotion ? false : "hidden"}
+      data-reveal=""
+      initial="hidden"
       animate={reducedMotion || !inView || isInView ? "visible" : "hidden"}
       variants={variants}
-      transition={reducedMotion ? { duration: 0 } : { duration: 0.4, delay, ease: "easeOut" }}
+      transition={reducedMotion ? { duration: 0 } : { duration: 0.5, delay, ease: [0.16, 1, 0.3, 1] }}
       className={className}
     >
       {children}

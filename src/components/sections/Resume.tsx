@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Briefcase, GraduationCap, Wrench } from "lucide-react"
 import { BlurFade } from "@/components/ui/blur-fade"
+import { dataIcons } from "@/lib/icons"
 import type { PortfolioJSON } from "@/types/portfolio"
 
 interface ResumeProps {
@@ -21,13 +22,13 @@ export default function Resume({ data }: ResumeProps) {
   const [active, setActive] = useState<TabKey>("experience")
 
   return (
-    <section id="resume" className="section-block border-b border-border">
+    <section id="resume" className="section-block">
       <div className="site-container">
         <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
           <div className="lg:sticky lg:top-24 lg:self-start">
             <BlurFade inView>
               <p className="eyebrow mb-4">Rekam Jejak</p>
-              <h2 className="section-title">Pengalaman yang membentuk cara kerja.</h2>
+              <h2 className="section-title">Pengalaman kerja dan pendidikan.</h2>
             </BlurFade>
             <div className="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Rekam jejak">
               {tabs.map((tab) => {
@@ -78,7 +79,7 @@ export default function Resume({ data }: ResumeProps) {
                 <ol className="border-t border-border">
                   {data.resume.experience.map((experience) => (
                     <li key={`${experience.company}-${experience.years}`} className="grid gap-3 border-b border-border py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
-                      <p className="text-sm font-medium tabular-nums text-primary">{experience.years}</p>
+                      <p className="text-sm font-medium tabular-nums text-highlight-ink">{experience.years}</p>
                       <div>
                         <h3 className="text-lg font-semibold text-balance">{experience.position}</h3>
                         <p className="mt-1 text-sm font-medium text-muted-foreground">{experience.company}</p>
@@ -95,7 +96,7 @@ export default function Resume({ data }: ResumeProps) {
                 <ol className="border-t border-border">
                   {data.resume.education.map((education) => (
                     <li key={`${education.school}-${education.years}`} className="grid gap-3 border-b border-border py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
-                      <p className="text-sm font-medium tabular-nums text-primary">{education.years}</p>
+                      <p className="text-sm font-medium tabular-nums text-highlight-ink">{education.years}</p>
                       <div>
                         <h3 className="text-lg font-semibold text-balance">{education.school}</h3>
                         {education.description ? (
@@ -109,17 +110,18 @@ export default function Resume({ data }: ResumeProps) {
 
             <div id="panel-expertise" role="tabpanel" aria-labelledby="tab-expertise" tabIndex={0} hidden={active !== "expertise"}>
                 <ul className="grid border-l border-t border-border sm:grid-cols-2">
-                  {data.achievements.map((achievement, index) => (
-                    <li key={achievement.title} className="border-b border-r border-border p-5">
-                      <span className="text-xs font-semibold tabular-nums text-primary">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      <h3 className="mt-4 font-semibold">{achievement.title}</h3>
-                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                        {achievement.description}
-                      </p>
-                    </li>
-                  ))}
+                  {data.achievements.map((achievement) => {
+                    const Icon = dataIcons[achievement.icon]
+                    return (
+                      <li key={achievement.title} className="border-b border-r border-border p-5">
+                        {Icon ? <Icon className="size-5 text-primary" aria-hidden="true" /> : null}
+                        <h3 className="mt-4 font-semibold">{achievement.title}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                          {achievement.description}
+                        </p>
+                      </li>
+                    )
+                  })}
                 </ul>
             </div>
           </BlurFade>

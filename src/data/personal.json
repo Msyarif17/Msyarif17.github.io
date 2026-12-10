@@ -25,7 +25,7 @@
     ]
   },
   "about": {
-    "text": "Saya adalah Senior Software Engineer dan Full-Stack Developer dengan pengalaman lebih dari lima tahun dan lebih dari 50 proyek di bidang e-commerce, finance, manufaktur, platform belajar, AI, dan automation. Saya menangani pengembangan secara end-to-end, mulai dari system design, backend, frontend, database, integrasi API, deployment, hingga operasional server production. Fokus saya adalah menghasilkan software yang aman, mudah dipelihara, dan benar-benar membantu proses bisnis pengguna.",
+    "text": "Saya adalah Senior Software Engineer dan Full-Stack Developer dengan pengalaman lebih dari lima tahun. Saya telah mengerjakan lebih dari 50 proyek di bidang e-commerce, keuangan, manufaktur, platform pembelajaran, kecerdasan buatan (AI), dan otomatisasi.\n\nSaya menangani pengembangan dari awal hingga akhir, mulai dari perancangan sistem, backend, frontend, basis data, integrasi API, hingga peluncuran dan pengelolaan server.\n\nFokus saya adalah membuat perangkat lunak yang aman, mudah dirawat, dan benar-benar membantu proses bisnis pengguna.",
     "quick_stats": [
       { "value": "5+", "label": "Tahun Pengalaman", "color": "text-blue-400" },
       { "value": "Full-Stack", "label": "Cakupan Teknis", "color": "text-green-400" },
@@ -33,57 +33,57 @@
       { "value": "End-to-End", "label": "Cara Kerja", "color": "text-yellow-400" }
     ],
     "what_i_love": [
-      { "icon": "code", "label": "Arsitektur yang Maintainable", "color": "text-blue-400" },
-      { "icon": "zap", "label": "Optimasi Performa", "color": "text-yellow-400" },
-      { "icon": "users", "label": "Kolaborasi Tim", "color": "text-green-400" },
-      { "icon": "lightbulb", "label": "Pemecahan Masalah", "color": "text-purple-400" },
-      { "icon": "rocket", "label": "Delivery ke Production", "color": "text-orange-400" },
-      { "icon": "coffee", "label": "Belajar Berkelanjutan", "color": "text-amber-400" }
+      { "icon": "lightbulb", "label": "Pemecahan masalah", "color": "text-purple-400" },
+      { "icon": "code", "label": "Arsitektur yang mudah dirawat", "color": "text-blue-400" },
+      { "icon": "users", "label": "Kerja sama tim", "color": "text-green-400" },
+      { "icon": "zap", "label": "Optimasi kinerja", "color": "text-yellow-400" },
+      { "icon": "rocket", "label": "Peluncuran aplikasi", "color": "text-orange-400" },
+      { "icon": "book-open", "label": "Belajar berkelanjutan", "color": "text-amber-400" }
     ],
     "freelance_status": "Tersedia untuk diskusi proyek"
   },
   "what_i_am_doing": [
     {
-      "title": "UI/UX Design",
-      "description": "Merancang antarmuka yang modern, intuitif, dan berorientasi pada pengguna dari wireframe hingga prototype siap produksi.",
+      "title": "Desain UI/UX",
+      "description": "Merancang antarmuka yang modern, mudah digunakan, dan berfokus pada pengguna, mulai dari wireframe hingga prototipe yang siap dikembangkan.",
       "icon": "./assets/images/services/figma.svg",
-      "tags": ["Figma", "Responsive", "Prototyping"],
-      "features": ["Wireframe & mockup", "Responsive di semua perangkat", "Design system & komponen"]
+      "tags": ["Figma", "Responsif", "Prototipe"],
+      "features": ["Rancangan kerangka & tampilan", "Tampilan responsif di semua perangkat", "Sistem desain & komponen"]
     },
     {
-      "title": "Frontend Development",
-      "description": "Membangun UI yang cepat, interaktif, dan pixel-perfect menggunakan React, Next.js, dan Tailwind CSS.",
+      "title": "Pengembangan Frontend",
+      "description": "Membangun tampilan aplikasi yang cepat, interaktif, dan presisi menggunakan React, Next.js, dan Tailwind CSS.",
       "icon": "./assets/images/services/react.svg",
       "tags": ["React", "Next.js", "Tailwind"],
-      "features": ["SPA & SSR/SSG", "Animasi & transisi halus", "Performa & aksesibilitas"]
+      "features": ["Rendering di sisi klien & server", "Animasi & transisi halus", "Kinerja & aksesibilitas"]
     },
     {
-      "title": "Backend Development",
-      "description": "Membangun sistem backend yang scalable, aman, dan efisien menggunakan Laravel, Lumen, dan CodeIgniter.",
+      "title": "Pengembangan Backend",
+      "description": "Membangun sistem backend yang aman, efisien, dan mudah dikembangkan menggunakan Laravel, Lumen, dan CodeIgniter.",
       "icon": "./assets/images/services/laravel.svg",
       "tags": ["Laravel", "Lumen", "CodeIgniter"],
-      "features": ["Arsitektur MVC & service layer", "Autentikasi & otorisasi", "Query efisien & anti N+1"]
+      "features": ["Arsitektur MVC & lapisan layanan", "Autentikasi & otorisasi", "Kueri basis data yang efisien"]
     },
     {
       "title": "REST API & Integrasi",
-      "description": "Desain dan pengembangan REST API yang aman, terdokumentasi, dan siap diintegrasikan dengan sistem pihak ketiga.",
+      "description": "Merancang dan mengembangkan REST API yang aman, terdokumentasi, dan siap dihubungkan dengan sistem pihak ketiga.",
       "icon": "./assets/images/services/postman.svg",
       "tags": ["RESTful", "JWT", "Webhook"],
-      "features": ["Endpoint aman & terstruktur", "Integrasi payment gateway", "Webhook & event-driven"]
+      "features": ["Endpoint yang aman & terstruktur", "Integrasi gerbang pembayaran", "Webhook & proses berbasis peristiwa"]
     },
     {
-      "title": "Database & Optimasi",
-      "description": "Perancangan skema database, optimasi query, dan pengelolaan data untuk aplikasi berskala besar.",
+      "title": "Basis Data & Optimasi",
+      "description": "Merancang skema basis data, mengoptimalkan kueri, dan mengelola data untuk aplikasi berskala besar.",
       "icon": "./assets/images/services/postgresql.svg",
       "tags": ["PostgreSQL", "MySQL", "Redis"],
-      "features": ["Skema relasional & normalisasi", "Optimasi query & indeks", "Caching & performa"]
+      "features": ["Skema relasional & normalisasi", "Optimasi kueri & indeks", "Cache & kinerja"]
     },
     {
       "title": "DevOps & Server",
-      "description": "Pengelolaan server, deployment CI/CD, konfigurasi VPS/cloud, dan monitoring untuk aplikasi production.",
+      "description": "Mengelola server, otomatisasi rilis (CI/CD), konfigurasi VPS/cloud, dan pemantauan untuk aplikasi yang sudah berjalan.",
       "icon": "./assets/images/services/docker.svg",
       "tags": ["Linux", "Nginx", "Docker"],
-      "features": ["Setup VPS & konfigurasi Nginx", "CI/CD pipeline & deployment", "SSL, firewall & monitoring"]
+      "features": ["Penyiapan VPS & konfigurasi Nginx", "Otomatisasi rilis (CI/CD)", "SSL, firewall & pemantauan"]
     }
   ],
   "clients": [
@@ -98,7 +98,7 @@
       "logo": "./assets/images/teknik-informatika-uin.png"
     },
     {
-      "name": "Joint Research Project",
+      "name": "Proyek Penelitian Bersama",
       "link": "http://194.233.91.96:8383/",
       "logo": "./assets/images/tamam.png"
     },
@@ -141,43 +141,43 @@
         "position": "Senior Software Engineer",
         "company": "PT Naturalva Herba Indonesia",
         "years": "Jun 2025 - Sekarang",
-        "description": "Memimpin pengembangan dan modernisasi sistem penjualan, operasional, finance, manufaktur, customer care, serta analitik. Menangani perancangan arsitektur, code review, mentoring, technical planning, deployment, monitoring, dan penyelesaian masalah production bersama stakeholder."
+        "description": "Memimpin pengembangan dan pembaruan sistem penjualan, operasional, keuangan, manufaktur, layanan pelanggan, dan analitik. Menangani perancangan arsitektur, peninjauan kode, pendampingan tim, perencanaan teknis, penerapan, pemantauan, serta penyelesaian masalah sistem bersama pemangku kepentingan."
       },
       {
         "position": "Full-Stack Developer",
         "company": "PT Naturalva Herba Indonesia",
         "years": "Agu 2023 - Jun 2025",
-        "description": "Mengembangkan aplikasi marketplace, order management, CRM, inventory, finance, periklanan, affiliate, dan dashboard realtime. Membangun integrasi marketplace, iklan, WhatsApp, payment gateway, serta mengelola deployment dan infrastruktur server Linux production."
+        "description": "Mengembangkan aplikasi marketplace, pengelolaan pesanan, CRM, persediaan, keuangan, periklanan, afiliasi, dan dasbor yang diperbarui secara langsung. Membangun integrasi marketplace, iklan, WhatsApp, dan gerbang pembayaran, serta mengelola penerapan dan infrastruktur server Linux."
       },
       {
-        "position": "Full-Stack Developer (Remote)",
+        "position": "Full-Stack Developer (Jarak Jauh)",
         "company": "Kejaksaan Republik Indonesia",
         "years": "Agu 2024 - Okt 2024",
         "description": "Mengembangkan fitur SIASN, pemilihan eselon, dan peta jabatan untuk pengelolaan data serta struktur organisasi. Menyiapkan ekspor PDF, Excel, dan DOC untuk administrasi dan pelaporan."
       },
       {
         "position": "Frontend Engineer",
-        "company": "Project Penelitian Aplikasi Tamam Informatika",
+        "company": "Proyek Penelitian Aplikasi Tamam Informatika",
         "years": "Feb 2023 - Apr 2023",
-        "description": "Merancang antarmuka aplikasi game berbasis web dan mengintegrasikannya dengan modul machine learning."
+        "description": "Merancang antarmuka aplikasi gim berbasis web dan menghubungkannya dengan modul pembelajaran mesin (machine learning)."
       },
       {
         "position": "Full-Stack Developer",
         "company": "UIN Sunan Gunung Djati Bandung",
         "years": "Apr 2022 - Jan 2023",
-        "description": "Mengembangkan website profil Teknik Informatika yang memuat informasi program studi, dosen, dan sumber daya akademik."
+        "description": "Mengembangkan situs web profil Teknik Informatika yang memuat informasi program studi, dosen, dan sumber daya akademik."
       },
       {
         "position": "Backend Engineer Intern",
         "company": "Digitiket.com",
         "years": "Jul 2022 - Des 2022",
-        "description": "Merancang dan mengembangkan REST API berbasis Lumen dan MySQL untuk platform ticketing. Mengimplementasikan user management, penjadwalan, pengelolaan tiket, serta integrasi pembayaran dengan kontrak API yang terstruktur."
+        "description": "Merancang dan mengembangkan REST API berbasis Lumen dan MySQL untuk platform penjualan tiket. Menerapkan pengelolaan pengguna, penjadwalan, pengelolaan tiket, dan integrasi pembayaran dengan spesifikasi API yang terstruktur."
       },
       {
         "position": "Freelance Web Developer",
-        "company": "Dinas Ketenaga Kerjaan Ciamis",
+        "company": "Dinas Ketenagakerjaan Ciamis",
         "years": "Sep 2021 - Okt 2022",
-        "description": "Mengembangkan website layanan informasi Dinas Ketenagakerjaan Ciamis dengan layout responsif dan fitur yang sesuai kebutuhan pengguna. Menangani implementasi, quality assurance, pemeliharaan, dan koordinasi kebutuhan bersama tim serta stakeholder."
+        "description": "Mengembangkan situs web layanan informasi Dinas Ketenagakerjaan Ciamis dengan tampilan responsif dan fitur yang sesuai kebutuhan pengguna. Menangani penerapan, pengujian mutu, pemeliharaan, serta koordinasi kebutuhan bersama tim dan pemangku kepentingan."
       }
     ]
   },
@@ -258,11 +258,11 @@
     { "name": "SMTP", "category": "Protocol" }
   ],
   "hero": {
-    "description": "Saya merancang, membangun, dan mengoperasikan software production untuk kebutuhan bisnis, mulai dari aplikasi web dan API hingga integrasi sistem serta infrastruktur server.",
+    "description": "Saya membangun aplikasi web, API, dan integrasi sistem untuk bisnis, lalu mengurus server tempat semuanya berjalan.",
     "stats": [
       { "value": "5+", "label": "Tahun pengalaman" },
-      { "value": "Full-Stack", "label": "Frontend sampai backend" },
-      { "value": "Production", "label": "Deployment & operations" }
+      { "value": "Full-Stack", "label": "Frontend hingga backend" },
+      { "value": "Siap pakai", "label": "Peluncuran & pengelolaan server" }
     ],
     "highlights": [
       { "icon": "zap", "label": "Performa Terukur" },
@@ -270,7 +270,7 @@
       { "icon": "cpu", "label": "Siap Production" },
       { "icon": "heart", "label": "Berorientasi Pengguna" }
     ],
-    "cta_primary": { "label": "Lihat Proyek", "href": "#portfolio", "icon": "rocket" },
+    "cta_primary": { "label": "Lihat Proyek", "href": "#portfolio", "icon": "folder-kanban" },
     "cta_secondary": { "label": "Mari Berdiskusi", "href": "#contact", "icon": "mail" }
   },
   "services": {
@@ -318,9 +318,9 @@
       "bar_width": "100%"
     },
     {
-      "icon": "code",
-      "title": "Delivery End-to-End",
-      "description": "Menangani proses dari system design hingga operasional production",
+      "icon": "workflow",
+      "title": "Pengerjaan dari Awal hingga Akhir",
+      "description": "Menangani proses dari perancangan sistem hingga pengelolaan aplikasi yang sudah berjalan",
       "icon_color": "text-blue-400",
       "bg": "from-blue-400/30 to-cyan-500/30",
       "shadow": "shadow-blue-500/20",
@@ -328,9 +328,9 @@
       "bar_width": "100%"
     },
     {
-      "icon": "users",
-      "title": "Integrasi Multi-Sistem",
-      "description": "Menghubungkan marketplace, payment, shipping, webhook, dan API eksternal",
+      "icon": "plug",
+      "title": "Integrasi Antarsistem",
+      "description": "Menghubungkan marketplace, pembayaran, pengiriman, webhook, dan API eksternal",
       "icon_color": "text-green-400",
       "bg": "from-green-400/30 to-emerald-500/30",
       "shadow": "shadow-green-500/20",
@@ -338,7 +338,7 @@
       "bar_width": "100%"
     },
     {
-      "icon": "star",
+      "icon": "layers",
       "title": "Laravel & React",
       "description": "Pengembangan backend dan frontend untuk aplikasi bisnis modern",
       "icon_color": "text-purple-400",
@@ -349,7 +349,7 @@
     },
     {
       "icon": "database",
-      "title": "Database Engineering",
+      "title": "Rekayasa Basis Data",
       "description": "Perancangan dan optimasi PostgreSQL, MySQL, serta Redis",
       "icon_color": "text-red-400",
       "bg": "from-red-400/30 to-rose-500/30",
@@ -358,9 +358,9 @@
       "bar_width": "100%"
     },
     {
-      "icon": "globe",
-      "title": "Production Operations",
-      "description": "Deployment, monitoring, backup, dan troubleshooting server Linux",
+      "icon": "server",
+      "title": "Pengelolaan Server",
+      "description": "Penerapan, pemantauan, pencadangan, dan penanganan masalah server Linux",
       "icon_color": "text-indigo-400",
       "bg": "from-indigo-400/30 to-violet-500/30",
       "shadow": "shadow-indigo-500/20",
@@ -371,13 +371,13 @@
   "portfolio": {
     "categories": [
       { "filter": "all", "label": "Semua Proyek", "icon": "grid-3x3" },
-      { "filter": "commerce", "label": "Commerce & Data", "icon": "bar-chart" },
+      { "filter": "commerce", "label": "E-commerce & Data", "icon": "bar-chart" },
       { "filter": "platform", "label": "Platform & DevOps", "icon": "server" },
       { "filter": "business", "label": "Sistem Bisnis", "icon": "briefcase" },
       { "filter": "web", "label": "Aplikasi Web", "icon": "globe" },
       { "filter": "api", "label": "API & Integrasi", "icon": "network" },
-      { "filter": "design", "label": "UI/UX", "icon": "palette" },
-      { "filter": "game", "label": "Game", "icon": "gamepad-2" }
+      { "filter": "design", "label": "Desain UI/UX", "icon": "palette" },
+      { "filter": "game", "label": "Gim", "icon": "gamepad-2" }
     ],
     "github_url": "https://github.com/msyarif17",
     "projects": [
@@ -387,13 +387,13 @@
         "image": "./assets/portofolio/mockup/marketplace.webp",
         "link": "https://marketplace.nhi.co.id",
         "role": "Lead Full-Stack & Platform Engineer",
-        "description": "Back office terpusat untuk mengelola order, settlement, revenue, cost, affiliate, advertising, master data, RBAC, dan laporan operasional dari beberapa marketplace.",
+        "description": "Sistem administrasi internal terpusat untuk mengelola pesanan, pencairan dana, pendapatan, biaya, afiliasi, iklan, data induk, hak akses berbasis peran, dan laporan operasional dari beberapa marketplace.",
         "responsibilities": [
-          "Merancang arsitektur aplikasi, data pipeline, dan canonical order model.",
-          "Mengembangkan dashboard React/Inertia, backend Laravel, queue, serta laporan keuangan dan operasional.",
-          "Mengintegrasikan TikTok Shop, Shopee, Lazada, webhook, settlement, dan advertising API."
+          "Merancang arsitektur aplikasi, alur data, dan model pesanan terpadu.",
+          "Mengembangkan dasbor React/Inertia, backend Laravel, antrean proses, serta laporan keuangan dan operasional.",
+          "Mengintegrasikan TikTok Shop, Shopee, dan Lazada, termasuk webhook serta API pencairan dana dan iklan."
         ],
-        "technologies": ["Laravel", "React", "TypeScript", "PostgreSQL", "Queue", "TikTok Shop API", "Shopee API"]
+        "technologies": ["Laravel", "React", "TypeScript", "PostgreSQL", "Antrean", "TikTok Shop API", "Shopee API"]
       },
       {
         "title": "Naturalva Multi-Store Commerce",
@@ -401,10 +401,10 @@
         "image": "./assets/portofolio/mockup/naturalva.webp",
         "link": "https://naturalva.co.id",
         "role": "Full-Stack Engineer",
-        "description": "Ekosistem e-commerce multi-storefront dengan admin back office, storefront API, checkout, inventory, promotion, payment, shipping, dan realtime order updates.",
+        "description": "Ekosistem e-commerce untuk beberapa toko sekaligus, dengan sistem administrasi internal, API etalase toko, proses checkout, persediaan, promosi, pembayaran, pengiriman, dan pembaruan pesanan secara langsung.",
         "responsibilities": [
-          "Membangun admin Laravel/React dan REST API untuk storefront Next.js.",
-          "Merancang multi-tenancy per domain, customer authentication, order, promotion, dan inventory flow.",
+          "Membangun panel admin Laravel/React dan REST API untuk etalase toko berbasis Next.js.",
+          "Merancang pemisahan toko berdasarkan domain, autentikasi pelanggan, serta alur pesanan, promosi, dan persediaan.",
           "Mengintegrasikan Xendit, Billplz, COD, Mengantar, EasyParcel, Maukirim, dan Laravel Reverb."
         ],
         "technologies": ["Laravel", "React", "Next.js", "PostgreSQL", "Xendit", "Billplz", "Laravel Reverb"]
@@ -415,11 +415,11 @@
         "image": "./assets/portofolio/mockup/parentinganak.webp",
         "link": "https://parentinganak.id",
         "role": "Software Architect & Full-Stack Engineer",
-        "description": "Platform konten parenting untuk video HLS, artikel SEO, e-book, template mewarnai, webinar, subscription, pembelian produk digital, moderasi, analitik, dan rekomendasi AI dalam satu codebase multi-domain.",
+        "description": "Platform konten pengasuhan anak dengan video HLS, artikel SEO, e-book, templat mewarnai, webinar, langganan, pembelian produk digital, moderasi, analitik, dan rekomendasi AI dalam satu basis kode untuk beberapa domain.",
         "responsibilities": [
-          "Merancang entitlement untuk subscription, pembelian satuan, dan akses konten.",
-          "Membangun pipeline upload S3 dan transcoding video HLS 360p, 720p, serta 1080p.",
-          "Mengembangkan payment webhook, background job, API, dashboard, dan integrasi layanan eksternal."
+          "Merancang pengaturan hak pengguna untuk langganan, pembelian satuan, dan akses konten.",
+          "Membangun alur unggah ke S3 dan konversi video HLS 360p, 720p, serta 1080p.",
+          "Mengembangkan webhook pembayaran, proses latar belakang, API, dasbor, dan integrasi layanan eksternal."
         ],
         "technologies": ["Laravel", "React", "TypeScript", "PostgreSQL", "S3", "HLS", "Xendit", "MCP"]
       },
@@ -429,11 +429,11 @@
         "image": "./assets/portofolio/mockup/smartup.webp",
         "link": "https://smartup.id",
         "role": "Full-Stack & Platform Engineer",
-        "description": "Platform katalog dan penyewaan aplikasi yang mengotomatisasi cloning service, subdomain, DNS, deployment, progress tracking, paket, serta akses aplikasi client.",
+        "description": "Platform katalog dan penyewaan aplikasi yang mengotomatiskan penggandaan layanan, subdomain, DNS, penerapan, pelacakan progres, paket, serta akses aplikasi klien.",
         "responsibilities": [
-          "Membangun provisioning flow dari subscription hingga aplikasi siap digunakan.",
-          "Mengintegrasikan Dokploy dan Cloudflare untuk duplicate service, DNS, domain, dan deployment.",
-          "Mengembangkan dashboard client, status deployment realtime, retry flow, dan gateway credential handoff."
+          "Membangun alur penyiapan aplikasi, mulai dari langganan hingga aplikasi siap digunakan.",
+          "Mengintegrasikan Dokploy dan Cloudflare untuk penggandaan layanan, DNS, domain, dan penerapan.",
+          "Mengembangkan dasbor klien, status penerapan secara langsung, alur coba ulang, dan serah terima kredensial gateway."
         ],
         "technologies": ["Laravel", "React", "TypeScript", "Dokploy", "Docker", "Cloudflare", "Reverb"]
       },
@@ -443,11 +443,11 @@
         "image": "./assets/portofolio/mockup/saas.webp",
         "link": "https://saas.nhi.co.id",
         "role": "Backend & Platform Engineer",
-        "description": "Control plane untuk source repository, application catalog, immutable release, build pipeline, subscription, workspace, RBAC, instance settings, dan custom domain.",
+        "description": "Pusat kendali untuk repositori kode sumber, katalog aplikasi, rilis yang tidak dapat diubah, alur build, langganan, ruang kerja, hak akses berbasis peran, pengaturan instans aplikasi, dan domain khusus.",
         "responsibilities": [
-          "Merancang domain model catalog, release, build, plan, subscription, workspace, dan membership.",
-          "Membangun admin Inertia, REST API client, tenant authorization, serta build-agent boundary.",
-          "Menyiapkan alur private GitHub, deploy key, OCI image digest, Xendit QRIS, dan runtime provisioning."
+          "Merancang model data untuk katalog, rilis, build, paket, langganan, ruang kerja, dan keanggotaan.",
+          "Membangun panel admin Inertia, REST API untuk klien, otorisasi per penyewa, serta pemisahan peran agen build.",
+          "Menyiapkan alur repositori GitHub privat, deploy key, OCI image digest, Xendit QRIS, dan penyiapan runtime aplikasi."
         ],
         "technologies": ["Laravel", "React", "PostgreSQL", "Docker", "GitHub", "OCI Registry", "Xendit"]
       },
@@ -457,11 +457,11 @@
         "image": "./assets/portofolio/mockup/bridge.webp",
         "link": "https://bridge.smartup.id",
         "role": "Backend & Integration Engineer",
-        "description": "Gateway multi-instance untuk OAuth, credential handoff, webhook delivery, request signing, replay protection, dan koneksi seller marketplace yang terisolasi.",
+        "description": "Gateway yang berjalan dalam beberapa instans untuk OAuth, serah terima kredensial, pengiriman webhook, tanda tangan permintaan, perlindungan dari pengulangan permintaan, dan koneksi penjual marketplace yang terisolasi.",
         "responsibilities": [
-          "Membangun OAuth lifecycle untuk TikTok Shop, Shopee, dan Lazada.",
-          "Menjaga isolasi credential, ownership, webhook delivery, dan resource per gateway instance.",
-          "Mengoptimalkan concurrency database agar request provider dapat diproses paralel dengan aman."
+          "Membangun siklus otorisasi OAuth untuk TikTok Shop, Shopee, dan Lazada.",
+          "Menjaga pemisahan kredensial, kepemilikan, pengiriman webhook, dan sumber daya untuk tiap instans gateway.",
+          "Mengoptimalkan penanganan akses serentak pada basis data agar permintaan dari penyedia dapat diproses paralel dengan aman."
         ],
         "technologies": ["Laravel", "PostgreSQL", "OAuth", "Webhook", "API Signing", "TikTok Shop", "Shopee"]
       },
@@ -471,13 +471,13 @@
         "image": "./assets/portofolio/mockup/finpro.webp",
         "link": "https://finpro.nhi.co.id",
         "role": "Full-Stack Engineer",
-        "description": "Platform finance dan operasional untuk chart of accounts, jurnal, budgeting, neraca, fixed asset, procurement, inventory, approval, customer, delivery, dan expense management.",
+        "description": "Platform keuangan dan operasional untuk daftar akun, jurnal, penganggaran, neraca, aset tetap, pengadaan, persediaan, persetujuan, pelanggan, pengiriman, dan pengelolaan pengeluaran.",
         "responsibilities": [
-          "Membangun alur purchase request dan purchase order dengan prioritas serta persetujuan bertahap.",
-          "Menghubungkan proses pengadaan, inventory, delivery, dan dokumen keuangan.",
-          "Menjaga sinkronisasi status dengan RSLA, audit trail, validasi, serta deployment production."
+          "Membangun alur permintaan pembelian dan pesanan pembelian dengan prioritas serta persetujuan bertahap.",
+          "Menghubungkan proses pengadaan, persediaan, pengiriman, dan dokumen keuangan.",
+          "Menjaga sinkronisasi status dengan RSLA, jejak audit, validasi, serta penerapan di server produksi."
         ],
-        "technologies": ["Laravel", "React", "PostgreSQL", "Workflow", "Webhook", "Audit Trail"]
+        "technologies": ["Laravel", "React", "PostgreSQL", "Alur Kerja", "Webhook", "Jejak Audit"]
       },
       {
         "title": "Finexa Accounting Platform",
@@ -485,11 +485,11 @@
         "image": "./assets/portofolio/mockup/finexa.webp",
         "link": "https://finexa.nhi.co.id",
         "role": "Full-Stack Engineer",
-        "description": "Aplikasi pembukuan multi-perusahaan yang menghubungkan buku besar, kas dan bank, penjualan, pembelian, persediaan, manufaktur, aset tetap, pajak, serta anggaran per cabang hingga 30 laporan keuangan.",
+        "description": "Aplikasi pembukuan untuk banyak perusahaan yang menghubungkan buku besar, kas dan bank, penjualan, pembelian, persediaan, manufaktur, aset tetap, pajak, serta anggaran per cabang hingga 30 laporan keuangan.",
         "responsibilities": [
-          "Membangun onboarding penyiapan pembukuan, pengaturan perusahaan, serta menu Buku Besar, Anggaran, dan Persediaan.",
-          "Mengembangkan katalog laporan keuangan, dasbor widget, palet perintah, dan hak akses per grup dengan log aktivitas.",
-          "Menyediakan REST API, OAuth, webhook, dokumentasi API, landing bilingual, dan operasional production."
+          "Membangun panduan awal penyiapan pembukuan, pengaturan perusahaan, serta menu Buku Besar, Anggaran, dan Persediaan.",
+          "Mengembangkan katalog laporan keuangan, dasbor berbasis widget, palet perintah, serta hak akses per grup dengan catatan aktivitas.",
+          "Menyediakan REST API, OAuth, webhook, dokumentasi API, halaman promosi (landing page) dua bahasa, dan operasional server produksi."
         ],
         "technologies": ["Laravel", "React", "TypeScript", "Inertia", "PostgreSQL", "OAuth", "Webhook"]
       },
@@ -499,13 +499,13 @@
         "image": "./assets/portofolio/mockup/manufaktur.webp",
         "link": "https://manufaktur.nhi.co.id",
         "role": "Platform & Server Engineer",
-        "description": "Deployment aplikasi manufacturing dan warehouse management untuk mendukung inventory, operasional gudang, produksi, serta proses akuntansi perusahaan.",
+        "description": "Penerapan aplikasi manufaktur dan manajemen gudang untuk mendukung persediaan, operasional gudang, produksi, serta proses akuntansi perusahaan.",
         "responsibilities": [
-          "Menyiapkan runtime Odoo berbasis Docker dan PostgreSQL pada server production.",
-          "Menangani database migration, backup, restore, module deployment, dan akses domain.",
-          "Melakukan maintenance, troubleshooting, serta pengamanan environment aplikasi."
+          "Menyiapkan lingkungan Odoo berbasis Docker dan PostgreSQL di server produksi.",
+          "Menangani migrasi basis data, pencadangan, pemulihan, penerapan modul, dan akses domain.",
+          "Melakukan pemeliharaan, penanganan masalah, serta pengamanan lingkungan aplikasi."
         ],
-        "technologies": ["Odoo", "Docker", "PostgreSQL", "Linux", "Backup & Restore", "Server Operations"]
+        "technologies": ["Odoo", "Docker", "PostgreSQL", "Linux", "Pencadangan & Pemulihan", "Pengelolaan Server"]
       },
       {
         "title": "OpenProject Delivery Platform",
@@ -513,11 +513,11 @@
         "image": "./assets/portofolio/mockup/projects.webp",
         "link": "https://projects.nhi.co.id",
         "role": "Platform & DevOps Engineer",
-        "description": "Platform kolaborasi proyek dengan work package, board, Gantt, meeting, time and cost, resource planning, email, serta realtime collaboration.",
+        "description": "Platform kolaborasi proyek dengan paket kerja, papan tugas, diagram Gantt, rapat, pencatatan waktu dan biaya, perencanaan sumber daya, email, serta kolaborasi langsung.",
         "responsibilities": [
-          "Men-deploy OpenProject dalam container dengan PostgreSQL dan persistent volume.",
-          "Menyiapkan Nginx/Plesk reverse proxy, WebSocket, Cloudflare, health check, serta rollback backup.",
-          "Mengonfigurasi SMTP, SPF, DKIM, DMARC, dan memverifikasi pengiriman email end-to-end."
+          "Menerapkan OpenProject dalam kontainer dengan PostgreSQL dan volume penyimpanan permanen.",
+          "Menyiapkan reverse proxy Nginx/Plesk, WebSocket, Cloudflare, pemeriksaan kesehatan layanan, serta cadangan untuk kembali ke versi sebelumnya.",
+          "Mengonfigurasi SMTP, SPF, DKIM, dan DMARC, lalu memverifikasi pengiriman email dari awal hingga akhir."
         ],
         "technologies": ["OpenProject", "Docker", "PostgreSQL", "Nginx", "Plesk", "Cloudflare", "SMTP"]
       },
@@ -527,68 +527,68 @@
         "image": "./assets/portofolio/mockup/infra.webp",
         "link": "#",
         "role": "Platform Engineer",
-        "description": "Setup dan operasional environment production untuk aplikasi marketplace, OMS, retail, finance, manufacturing, analytics, bot, messaging, dan SaaS pada beberapa server Linux.",
+        "description": "Penyiapan dan pengoperasian lingkungan produksi untuk aplikasi marketplace, OMS, ritel, keuangan, manufaktur, analitik, bot, perpesanan, dan SaaS di beberapa server Linux.",
         "responsibilities": [
-          "Mengelola Plesk, Nginx, Docker, Dokploy, domain routing, DNS, SSL/TLS, dan reverse proxy.",
-          "Menangani PostgreSQL, MySQL, Redis, queue worker, scheduler, monitoring, backup, dan restore.",
-          "Melakukan deployment, server hardening, log analysis, incident troubleshooting, dan rollback planning."
+          "Mengelola Plesk, Nginx, Docker, Dokploy, pengarahan domain, DNS, SSL/TLS, dan reverse proxy.",
+          "Menangani PostgreSQL, MySQL, Redis, pemroses antrean, penjadwal tugas, pemantauan, pencadangan, dan pemulihan data.",
+          "Melakukan penerapan, pengamanan server, analisis log, penanganan insiden, dan perencanaan pemulihan ke versi sebelumnya."
         ],
-        "technologies": ["Linux", "Docker", "Plesk", "Nginx", "Dokploy", "Cloudflare", "PostgreSQL", "Monitoring"]
+        "technologies": ["Linux", "Docker", "Plesk", "Nginx", "Dokploy", "Cloudflare", "PostgreSQL", "Pemantauan"]
       },
       {
         "title": "OMS Order Management Platform",
         "category": "commerce",
         "image": "./assets/portofolio/mockup/oms.webp",
         "link": "https://oms.nhi.co.id",
-        "description": "Sistem pengelolaan pesanan dengan landing page builder, embedded form, checkout, pembayaran, invoice, pengiriman, short link, abandoned order, tindak lanjut WhatsApp, dan Meta conversion event.",
-        "technologies": ["Order Management", "Checkout", "Payment Gateway", "WhatsApp", "Meta Conversion API"]
+        "description": "Sistem pengelolaan pesanan dengan pembuat halaman promosi (landing page), formulir sematan, proses checkout, pembayaran, faktur, pengiriman, tautan pendek, pesanan yang belum diselesaikan, tindak lanjut WhatsApp, dan pelacakan konversi Meta.",
+        "technologies": ["Pengelolaan Pesanan", "Checkout", "Gerbang Pembayaran", "WhatsApp", "Meta Conversion API"]
       },
       {
         "title": "Affiliate, Metrics, Retail & Tokopedia Bot",
         "category": "commerce",
         "image": "./assets/portofolio/mockup/affiliate.webp",
         "link": "#",
-        "description": "Rangkaian sistem untuk creator dan campaign, scraping, eksekusi TikTok, analitik sosial, performa iklan, metrik livestream dan video, laporan SPG, sell-out, serta otomasi workflow pesanan.",
-        "technologies": ["TikTok", "Meta Ads", "Shopee Ads", "Social Analytics", "Automation"]
+        "description": "Rangkaian sistem untuk kreator dan kampanye, pengambilan data otomatis (scraping), eksekusi TikTok, analitik media sosial, kinerja iklan, metrik siaran langsung dan video, laporan SPG, penjualan ke konsumen (sell-out), serta otomasi alur kerja pesanan.",
+        "technologies": ["TikTok", "Meta Ads", "Shopee Ads", "Analitik Media Sosial", "Otomatisasi"]
       },
       {
         "title": "Manufacturing System",
         "category": "business",
         "image": "./assets/portofolio/mockup/manufacturing.webp",
         "link": "#",
-        "description": "Sistem produksi dan gudang yang mencakup bill of materials, kebutuhan material, production order, inventory, barcode dan QR code, goods receipt, delivery order, serta integrasi Accurate, Kelola, GreatDay, dan RSLA.",
-        "technologies": ["BOM", "Inventory", "Barcode/QR", "Accurate", "RSLA"]
+        "description": "Sistem produksi dan gudang yang mencakup daftar bahan baku (bill of materials), kebutuhan material, perintah produksi, persediaan, barcode dan kode QR, penerimaan barang, surat jalan, serta integrasi Accurate, Kelola, GreatDay, dan RSLA.",
+        "technologies": ["BOM", "Persediaan", "Barcode/QR", "Accurate", "RSLA"]
       },
       {
         "title": "RSLA, NICE & Career Workflows",
         "category": "business",
         "image": "./assets/portofolio/mockup/rsla.webp",
         "link": "#",
-        "description": "Workflow request dan SLA, persetujuan bertingkat, OKR/KPI/BSC, struktur organisasi, rekrutmen, tes online, onboarding, dan metrik tenaga kerja dengan integrasi Google Drive, email, serta WhatsApp.",
-        "technologies": ["Workflow", "OKR/KPI", "Applicant Tracking", "Google Drive", "WhatsApp"]
+        "description": "Alur kerja permintaan dan SLA, persetujuan bertingkat, OKR/KPI/BSC, struktur organisasi, rekrutmen, tes daring, orientasi karyawan baru, dan metrik tenaga kerja, terintegrasi dengan Google Drive, email, serta WhatsApp.",
+        "technologies": ["Alur Kerja", "OKR/KPI", "Pelacakan Pelamar", "Google Drive", "WhatsApp"]
       },
       {
         "title": "Kita Berdikari & Learning Platform",
         "category": "web",
         "image": "./assets/portofolio/mockup/kitaberdikari.webp",
         "link": "https://kitaberdikari.com",
-        "description": "Platform pembelajaran dan komunitas dengan course, modul, tugas, sertifikat, mentor, membership, event, Google Meet, pencarian Algolia, pembayaran, replay, analitik, dan activity log.",
-        "technologies": ["Learning Management", "Algolia", "Google Meet", "Payment", "Analytics"]
+        "description": "Platform pembelajaran dan komunitas dengan kursus, modul, tugas, sertifikat, mentor, keanggotaan, acara, Google Meet, pencarian Algolia, pembayaran, rekaman ulang, analitik, dan catatan aktivitas.",
+        "technologies": ["Manajemen Pembelajaran", "Algolia", "Google Meet", "Pembayaran", "Analitik"]
       },
       {
         "title": "Kopdar & Workshop",
         "category": "web",
         "image": "./assets/portofolio/mockup/kopdar.webp",
         "link": "https://kopdar.kitaberdikari.com",
-        "description": "Aplikasi event dan komunitas berbasis Next.js untuk pendaftaran, pengalaman interaktif, peta, serta visual 3D.",
-        "technologies": ["Next.js", "Event Registration", "Interactive Map", "3D"]
+        "description": "Aplikasi acara dan komunitas berbasis Next.js untuk pendaftaran, pengalaman interaktif, peta, serta tampilan 3D.",
+        "technologies": ["Next.js", "Pendaftaran Acara", "Peta Interaktif", "3D"]
       },
       {
         "title": "NICE Agentic AI",
         "category": "platform",
         "image": "./assets/portofolio/mockup/nice.webp",
         "link": "#",
-        "description": "Platform RAG untuk ingestion dokumen, semantic search, riset web, dan browser automation dengan alur agentic AI.",
+        "description": "Platform RAG untuk pengolahan dokumen, pencarian berbasis makna, riset web, dan otomasi browser dengan alur kerja AI yang bertindak mandiri (agentic AI).",
         "technologies": ["LangChain", "LangGraph", "OpenAI", "ChromaDB", "FastAPI", "RAG"]
       },
       {
@@ -596,7 +596,7 @@
         "category": "platform",
         "image": "./assets/portofolio/mockup/waba.webp",
         "link": "#",
-        "description": "Inbox multi-tim untuk penugasan percakapan, routing SLA, template, media, tag, eskalasi, dan webhook WhatsApp.",
+        "description": "Kotak masuk untuk banyak tim dengan pembagian percakapan, pengarahan berdasarkan SLA, templat, media, label, eskalasi, dan webhook WhatsApp.",
         "technologies": ["WhatsApp Business API", "OpenWA", "WPPConnect", "MongoDB", "Redis", "Webhook"]
       },
       {
@@ -604,7 +604,7 @@
         "category": "api",
         "image": "./assets/portofolio/mockup/router9.webp",
         "link": "#",
-        "description": "Gateway AI dan API dengan proxy routing, JWT, visual flow editor, dashboard Next.js, serta agregasi sinyal Discord, Telegram, dan WhatsApp dengan deduplikasi.",
+        "description": "Gateway AI dan API dengan pengarahan lewat proxy, JWT, editor alur visual, dasbor Next.js, serta penggabungan sinyal dari Discord, Telegram, dan WhatsApp dengan penghapusan duplikat.",
         "technologies": ["AI Gateway", "JWT", "Next.js", "Discord", "Telegram", "WhatsApp"]
       },
       {
@@ -612,8 +612,8 @@
         "category": "api",
         "image": "./assets/portofolio/mockup/automation.webp",
         "link": "#",
-        "description": "Layanan otomasi untuk Accurate finance API, Google Maps scraper, affiliate broadcast socket, notifikasi realtime, webhook, dan background worker.",
-        "technologies": ["Accurate API", "Google Maps", "WebSocket", "Webhook", "Background Jobs"]
+        "description": "Layanan otomasi untuk API keuangan Accurate, pengambil data Google Maps, siaran pesan afiliasi melalui socket, notifikasi langsung, webhook, dan proses latar belakang.",
+        "technologies": ["Accurate API", "Google Maps", "WebSocket", "Webhook", "Proses Latar Belakang"]
       },
       {
         "title": "SIASN & Peta Jabatan Kejaksaan RI",
@@ -621,24 +621,24 @@
         "image": "./assets/portofolio/mockup/siasn.webp",
         "link": "#",
         "role": "Full-Stack Developer (Remote)",
-        "description": "Fitur pengelolaan SIASN, pemilihan eselon, dan peta jabatan untuk data serta struktur organisasi, dilengkapi ekspor PDF, Excel, dan DOC untuk administrasi.",
-        "technologies": ["SIASN", "Organization Data", "PDF", "Excel", "DOC"]
+        "description": "Fitur pengelolaan SIASN, pemilihan eselon, dan peta jabatan untuk data serta struktur organisasi, dilengkapi ekspor ke PDF, Excel, dan DOC untuk keperluan administrasi.",
+        "technologies": ["SIASN", "Data Organisasi", "PDF", "Excel", "DOC"]
       },
       {
         "title": "iCho & Lily Brand Website",
         "category": "web",
         "image": "./assets/portofolio/mockup/icholily.webp",
         "link": "https://icholily.com",
-        "description": "Website iCho & Lily untuk konten dan produk digital parenting, dengan antarmuka responsif serta fokus pada SEO dan performa halaman.",
-        "technologies": ["Responsive UI", "SEO", "Content Platform"]
+        "description": "Website iCho & Lily untuk konten dan produk digital seputar pengasuhan anak, dengan antarmuka responsif serta fokus pada SEO dan kinerja halaman.",
+        "technologies": ["Tampilan Responsif", "SEO", "Platform Konten"]
       },
       {
         "title": "Caladeva Brand Website",
         "category": "web",
         "image": "./assets/portofolio/mockup/caladeva.webp",
         "link": "#",
-        "description": "Website brand dengan antarmuka responsif serta fokus pada SEO dan performa halaman.",
-        "technologies": ["Responsive UI", "SEO", "Web Performance"]
+        "description": "Website merek dengan antarmuka responsif serta fokus pada SEO dan kinerja halaman.",
+        "technologies": ["Tampilan Responsif", "SEO", "Kinerja Web"]
       },
       {
         "title": "DigiTiket Ticketing API",
@@ -646,8 +646,8 @@
         "image": "./assets/portofolio/mockup/digitiket.webp",
         "link": "https://digitiket.com",
         "role": "Backend Engineer Intern",
-        "description": "REST API untuk manajemen pengguna, jadwal, tiket, integrasi pembayaran, rancangan database, dan optimasi query platform ticketing.",
-        "technologies": ["Lumen", "MySQL", "REST API", "Payment Integration"]
+        "description": "REST API untuk pengelolaan pengguna, jadwal, tiket, integrasi pembayaran, rancangan basis data, dan optimasi kueri pada platform penjualan tiket.",
+        "technologies": ["Lumen", "MySQL", "REST API", "Integrasi Pembayaran"]
       },
       {
         "title": "Website Layanan Informasi Kabupaten Ciamis",
@@ -655,8 +655,8 @@
         "image": "./assets/portofolio/mockup/disnaker.webp",
         "link": "https://disnaker.ciamiskab.go.id/",
         "role": "Freelance Web Developer",
-        "description": "Website layanan informasi publik yang responsif untuk kebutuhan pengguna dan stakeholder, termasuk pengujian, pemeliharaan, serta penyesuaian fitur.",
-        "technologies": ["Responsive UI", "Public Information", "Web Maintenance"]
+        "description": "Website layanan informasi publik yang responsif untuk kebutuhan pengguna dan pemangku kepentingan, termasuk pengujian, pemeliharaan, serta penyesuaian fitur.",
+        "technologies": ["Tampilan Responsif", "Informasi Publik", "Pemeliharaan Web"]
       },
       {
         "title": "Web Profile - Informatics Engineering",
@@ -671,7 +671,7 @@
         "category": "game",
         "image": "./assets/portofolio/mockup/tamam.webp",
         "link": "http://194.233.91.96:8383/",
-        "description": "Game multiplayer berbasis web yang dikembangkan secara kolaboratif dengan mekanisme permainan realtime dan interaksi antarpemain.",
+        "description": "Gim multipemain berbasis web yang dikembangkan secara kolaboratif dengan mekanisme permainan langsung dan interaksi antarpemain.",
         "technologies": ["JavaScript", "HTML5", "CSS3", "PHP"]
       },
       {
@@ -679,7 +679,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/webinar.webp",
         "link": "#",
-        "description": "Platform pengelolaan webinar Informatika yang mendukung registrasi peserta, penjadwalan acara, dan pengelolaan sesi online.",
+        "description": "Platform pengelolaan webinar Informatika yang mendukung pendaftaran peserta, penjadwalan acara, dan pengelolaan sesi daring.",
         "technologies": ["Laravel", "MySQL", "Bootstrap", "JavaScript"]
       },
       {
@@ -687,7 +687,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/tokoku.webp",
         "link": "#",
-        "description": "Aplikasi e-commerce untuk mengelola operasional toko online, termasuk katalog produk, pesanan, dan interaksi pelanggan.",
+        "description": "Aplikasi e-commerce untuk mengelola operasional toko daring, termasuk katalog produk, pesanan, dan interaksi pelanggan.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "Alpine.js"]
       },
       {
@@ -695,7 +695,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/siciva.webp",
         "link": "https://siciva.naturalva.co.id",
-        "description": "Sistem inventory dan distribusi PT Naturalva Herba Indonesia untuk menyederhanakan operasional gudang serta pemantauan stok secara realtime.",
+        "description": "Sistem persediaan dan distribusi PT Naturalva Herba Indonesia untuk menyederhanakan operasional gudang serta pemantauan stok secara langsung.",
         "technologies": ["Laravel", "PostgreSQL", "Vue.js", "Tailwind CSS"]
       },
       {
@@ -711,7 +711,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/mainnaturalva.webp",
         "link": "https://main.naturalva.co.id",
-        "description": "Dashboard analitik penjualan realtime untuk business intelligence, pemantauan performa, dan pengambilan keputusan manajemen.",
+        "description": "Dasbor analitik penjualan secara langsung untuk analisis bisnis, pemantauan kinerja, dan pengambilan keputusan manajemen.",
         "technologies": ["Laravel", "PostgreSQL", "Chart.js", "Tailwind CSS"]
       },
       {
@@ -719,7 +719,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/nutrahasiat.webp",
         "link": "https://nutrahasiat.co.id",
-        "description": "Website company profile PT Nutrahasiat International yang menampilkan produk, layanan, dan identitas brand melalui desain modern dan responsif.",
+        "description": "Website profil perusahaan PT Nutrahasiat International yang menampilkan produk, layanan, dan identitas merek melalui desain modern dan responsif.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "JavaScript"]
       },
       {
@@ -743,7 +743,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/natcare-dashboard.webp",
         "link": "https://natcare.naturalva.co.id",
-        "description": "Dashboard customer care berbasis microservices untuk pengelolaan support, ticketing, dan pemantauan layanan secara terintegrasi.",
+        "description": "Dasbor layanan pelanggan berbasis microservices untuk pengelolaan dukungan, sistem tiket, dan pemantauan layanan secara terintegrasi.",
         "technologies": ["Laravel", "Microservices", "PostgreSQL", "Vue.js", "Tailwind CSS"]
       },
       {
@@ -751,7 +751,7 @@
         "category": "design",
         "image": "./assets/portofolio/mockup/natcare-login.webp",
         "link": "https://natcare.naturalva.co.id",
-        "description": "Antarmuka autentikasi Natcare yang modern dan responsif dengan flow login, registrasi, dan dukungan keamanan akun.",
+        "description": "Antarmuka autentikasi Natcare yang modern dan responsif dengan alur masuk akun, pendaftaran, dan dukungan keamanan akun.",
         "technologies": ["Laravel", "Tailwind CSS", "JavaScript"]
       },
       {
@@ -759,7 +759,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/natcare.webp",
         "link": "https://natcare.naturalva.co.id",
-        "description": "Platform customer care untuk menangani workflow dukungan pelanggan, permintaan layanan, dan kolaborasi tim secara end-to-end.",
+        "description": "Platform layanan pelanggan untuk menangani alur kerja dukungan pelanggan, permintaan layanan, dan kolaborasi tim dari awal hingga akhir.",
         "technologies": ["Laravel", "PostgreSQL", "Vue.js", "Tailwind CSS"]
       },
       {
@@ -767,7 +767,7 @@
         "category": "api",
         "image": "./assets/portofolio/mockup/noc.webp",
         "link": "https://noc.nhi.co.id",
-        "description": "Platform Network Operations Center yang mengintegrasikan API internal, webhook marketplace, dan pemantauan operasional realtime untuk NHI.",
+        "description": "Platform Network Operations Center yang mengintegrasikan API internal, webhook marketplace, dan pemantauan operasional secara langsung untuk NHI.",
         "technologies": ["Laravel", "REST API", "PostgreSQL", "JavaScript"]
       },
       {
@@ -775,7 +775,7 @@
         "category": "design",
         "image": "./assets/portofolio/mockup/simalva-login.webp",
         "link": "https://simalva.naturalva.co.id",
-        "description": "Antarmuka login Simalva yang konsisten dengan brand, dilengkapi role-based access control dan flow autentikasi yang aman.",
+        "description": "Antarmuka masuk akun Simalva yang selaras dengan identitas merek, dilengkapi hak akses berbasis peran dan alur autentikasi yang aman.",
         "technologies": ["Laravel", "Tailwind CSS", "JavaScript"]
       },
       {
@@ -783,7 +783,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/simalva.webp",
         "link": "https://simalva.naturalva.co.id",
-        "description": "Sistem pengelolaan iklan terpusat yang mengintegrasikan TikTok Ads, Google Ads, dan Facebook Ads untuk memantau performa kampanye.",
+        "description": "Sistem pengelolaan iklan terpusat yang mengintegrasikan TikTok Ads, Google Ads, dan Facebook Ads untuk memantau kinerja kampanye.",
         "technologies": ["Laravel", "PostgreSQL", "TikTok API", "Google Ads API", "Facebook API"]
       },
       {
@@ -791,7 +791,7 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/naturalvaherba.webp",
         "link": "https://naturalvaherba.co.id",
-        "description": "Website korporat PT Naturalva Herba Indonesia yang menampilkan katalog produk, profil brand, dan konten yang dioptimalkan untuk SEO.",
+        "description": "Website perusahaan PT Naturalva Herba Indonesia yang menampilkan katalog produk, profil merek, dan konten yang dioptimalkan untuk SEO.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "JavaScript"]
       },
       {
@@ -799,8 +799,8 @@
         "category": "web",
         "image": "./assets/portofolio/mockup/naic.webp",
         "link": "https://naic.nhi.co.id",
-        "description": "Dashboard market, finance, dan PNL dengan AI Trade Planner, integrasi Bitget API, Degen Screener, RugCheck, antarmuka DeFi, serta otomasi copy-trading DEX.",
-        "technologies": ["AI Trade Planner", "Bitget API", "DeFi", "DEX", "Trading Automation"]
+        "description": "Dasbor pasar, keuangan, dan laba rugi (PNL) dengan AI Trade Planner, integrasi Bitget API, Degen Screener, RugCheck, antarmuka DeFi, serta otomasi copy-trading di DEX.",
+        "technologies": ["AI Trade Planner", "Bitget API", "DeFi", "DEX", "Otomatisasi Trading"]
       }
     ]
   },

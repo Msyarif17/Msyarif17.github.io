@@ -15,16 +15,11 @@ export default function Clients({ data }: ClientsProps) {
   if (!data.clients?.length) return null
 
   return (
-    <section id="clients" className="section-block border-b border-border">
+    <section id="clients" className="section-block">
       <div className="site-container">
-        <BlurFade inView className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-          <div>
-            <p className="eyebrow mb-4">Kolaborasi</p>
-            <h2 className="section-title">Dipercaya lintas organisasi.</h2>
-          </div>
-          <p className="section-copy max-w-md">
-            Beberapa organisasi dan tim yang pernah berkolaborasi dalam pengembangan produk digital.
-          </p>
+        <BlurFade inView>
+          <p className="eyebrow mb-4">Kolaborasi</p>
+          <h2 className="section-title">Organisasi yang pernah bekerja sama dengan saya.</h2>
         </BlurFade>
 
         <BlurFade inView delay={0.08} className="mt-12">

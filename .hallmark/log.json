@@ -1,0 +1,47 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "kept",
+  "theme": "brand",
+  "hero": "Settled, figure row cut",
+  "nav": "kept, solid",
+  "footer": "kept",
+  "imagery": "photographs",
+  "photos": [
+   "the owner portrait"
+  ],
+  "sections": [
+   "hero: one screen",
+   "about: flowchart to list",
+   "services: header on top, open 3-column grid",
+   "skills: one index"
+  ],
+  "signature": "the owner portrait in the sky hero",
+  "waived": [
+   "39b"
+  ],
+  "prompt": "portfolio of a senior software engineer, all sections",
+  "date": "2026-12-10"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "section",
+  "shape": "kept",
+  "theme": "brand",
+  "hero": "kept",
+  "nav": "kept",
+  "footer": "kept",
+  "imagery": "none",
+  "photos": [],
+  "sections": [
+   "skills: one index, group rows over a shared column grid"
+  ],
+  "signature": "the stack set as one index",
+  "waived": [],
+  "prompt": "portfolio of a senior software engineer, technology section",
+  "date": "2026-12-10"
+ }
+]

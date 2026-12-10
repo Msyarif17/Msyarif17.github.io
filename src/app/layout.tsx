@@ -17,7 +17,7 @@ const heading = DM_Serif_Display({
 export const metadata: Metadata = {
   title: "Muhammad Syarif Setiadi | Senior Software Engineer & Full-Stack Developer",
   description:
-    "Portofolio Muhammad Syarif Setiadi, Senior Software Engineer dan Full-Stack Developer dengan pengalaman membangun aplikasi bisnis, e-commerce, SaaS, integrasi API, serta infrastruktur production.",
+    "Portofolio Muhammad Syarif Setiadi, Senior Software Engineer dan Full-Stack Developer dengan pengalaman membangun aplikasi bisnis, e-commerce, SaaS, integrasi API, serta infrastruktur server.",
   keywords:
     "Muhammad Syarif Setiadi, Senior Software Engineer, Full-Stack Developer, Laravel Developer, React Developer, Next.js, PostgreSQL, API Integration, DevOps, Docker, Linux, Indonesia",
   authors: [{ name: "Muhammad Syarif Setiadi" }],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     locale: "id_ID",
     title: "Muhammad Syarif Setiadi | Senior Software Engineer",
     description:
-      "Portofolio aplikasi bisnis, platform commerce, SaaS, integrasi API, dan infrastruktur production yang dikerjakan secara end-to-end.",
+      "Portofolio aplikasi bisnis, platform e-commerce, SaaS, integrasi API, dan infrastruktur server yang dikerjakan dari awal hingga akhir.",
     url: "https://msyarif17.github.io/",
     siteName: "Portofolio Muhammad Syarif Setiadi",
     images: [
@@ -42,15 +42,15 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Muhammad Syarif Setiadi | Senior Software Engineer",
     description:
-      "Senior Software Engineer dan Full-Stack Developer untuk aplikasi, integrasi, deployment, dan operasional production.",
+      "Senior Software Engineer dan Full-Stack Developer untuk pengembangan aplikasi, integrasi sistem, peluncuran, dan pengelolaan server.",
     images: ["https://msyarif17.github.io/website-demo-image/cuplikan.png"],
   },
 }
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#000000" },
+    { media: "(prefers-color-scheme: light)", color: "#f8fbfe" },
+    { media: "(prefers-color-scheme: dark)", color: "#0c1015" },
   ],
 }
 
@@ -103,6 +103,11 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: "<style>[data-reveal]{opacity:1!important;transform:none!important}</style>",
+          }}
         />
       </head>
       <body>{children}</body>

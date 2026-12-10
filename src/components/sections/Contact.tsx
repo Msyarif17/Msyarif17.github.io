@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { ArrowUpRight, Mail, MapPin, Phone, Send } from "lucide-react"
 import { BlurFade } from "@/components/ui/blur-fade"
+import GradientASCII from "@/components/ui/GradientASCII"
 import type { PortfolioJSON } from "@/types/portfolio"
 
 interface ContactProps {
@@ -21,14 +22,25 @@ export default function Contact({ data }: ContactProps) {
   }
 
   return (
-    <section id="contact" className="section-block">
+    <section id="contact" className="section-block tint-navy relative isolate">
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 bottom-[calc(var(--footer-height)*-1)] -z-10 bg-background"
+        aria-hidden="true"
+      >
+        <GradientASCII
+          mouseInteraction={false}
+          clickEffect="none"
+          className="[mask-image:linear-gradient(to_bottom,transparent_30%,black_80%)]"
+        />
+        <div className="contact-fade absolute inset-x-0 top-0 h-18 sm:h-26 lg:h-34" />
+      </div>
       <div className="site-container">
         <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           <BlurFade inView>
             <p className="eyebrow mb-4">Kontak</p>
-            <h2 className="section-title">Mari bicarakan sistem berikutnya.</h2>
+            <h2 className="section-title">Mari diskusikan proyek Anda.</h2>
             <p className="section-copy mt-6">
-              Ceritakan tujuan, kendala, dan konteks bisnisnya. Saya akan membantu menerjemahkannya menjadi langkah teknis yang jelas.
+              Ceritakan apa yang ingin Anda bangun dan kendalanya. Saya bantu susun langkah teknisnya.
             </p>
 
             <address className="mt-10 not-italic">
@@ -77,7 +89,7 @@ export default function Contact({ data }: ContactProps) {
           </BlurFade>
 
           <BlurFade inView delay={0.08} className="self-start">
-            <form onSubmit={handleSubmit} className="surface rounded-xl p-6 sm:p-8">
+            <form onSubmit={handleSubmit} className="surface tint-light rounded-xl p-6 sm:p-8">
               <div className="grid gap-6">
                 <div>
                   <label htmlFor="contact-name" className="mb-2 block text-sm font-semibold">
@@ -135,7 +147,7 @@ export default function Contact({ data }: ContactProps) {
                 <button
                   type="submit"
                   aria-describedby="email-form-note"
-                  className="focus-ring inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors duration-200 hover:bg-primary/90"
+                  className="focus-ring inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-highlight px-5 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
                 >
                   <Send className="size-4" aria-hidden="true" />
                   {contact_form.form_btn_text}
