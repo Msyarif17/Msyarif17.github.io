@@ -384,7 +384,7 @@
       {
         "title": "Marketplace Commerce Hub",
         "category": "commerce",
-        "image": "./assets/portofolio/live/marketplace-nhi.png",
+        "image": "./assets/portofolio/mockup/marketplace.webp",
         "link": "https://marketplace.nhi.co.id",
         "role": "Lead Full-Stack & Platform Engineer",
         "description": "Back office terpusat untuk mengelola order, settlement, revenue, cost, affiliate, advertising, master data, RBAC, dan laporan operasional dari beberapa marketplace.",
@@ -398,7 +398,7 @@
       {
         "title": "Naturalva Multi-Store Commerce",
         "category": "commerce",
-        "image": "./assets/portofolio/naturalvaherba.co.id.png",
+        "image": "./assets/portofolio/mockup/naturalva.webp",
         "link": "https://naturalva.co.id",
         "role": "Full-Stack Engineer",
         "description": "Ekosistem e-commerce multi-storefront dengan admin back office, storefront API, checkout, inventory, promotion, payment, shipping, dan realtime order updates.",
@@ -412,7 +412,7 @@
       {
         "title": "ParentingAnak Content & Commerce Platform",
         "category": "web",
-        "image": "./assets/portofolio/live/parentinganak.png",
+        "image": "./assets/portofolio/mockup/parentinganak.webp",
         "link": "https://parentinganak.id",
         "role": "Software Architect & Full-Stack Engineer",
         "description": "Platform konten parenting untuk video HLS, artikel SEO, e-book, template mewarnai, webinar, subscription, pembelian produk digital, moderasi, analitik, dan rekomendasi AI dalam satu codebase multi-domain.",
@@ -426,7 +426,7 @@
       {
         "title": "Smartup Application Rental Platform",
         "category": "platform",
-        "image": "./assets/portofolio/live/smartup.png",
+        "image": "./assets/portofolio/mockup/smartup.webp",
         "link": "https://smartup.id",
         "role": "Full-Stack & Platform Engineer",
         "description": "Platform katalog dan penyewaan aplikasi yang mengotomatisasi cloning service, subdomain, DNS, deployment, progress tracking, paket, serta akses aplikasi client.",
@@ -440,7 +440,7 @@
       {
         "title": "SaaS Management Control Plane",
         "category": "platform",
-        "image": "./assets/portofolio/live/saas-platform.png",
+        "image": "./assets/portofolio/mockup/saas.webp",
         "link": "https://saas.nhi.co.id",
         "role": "Backend & Platform Engineer",
         "description": "Control plane untuk source repository, application catalog, immutable release, build pipeline, subscription, workspace, RBAC, instance settings, dan custom domain.",
@@ -454,7 +454,7 @@
       {
         "title": "Marketplace Integration Gateway",
         "category": "api",
-        "image": "./assets/portofolio/live/bridge-smartup.png",
+        "image": "./assets/portofolio/mockup/bridge.webp",
         "link": "https://bridge.smartup.id",
         "role": "Backend & Integration Engineer",
         "description": "Gateway multi-instance untuk OAuth, credential handoff, webhook delivery, request signing, replay protection, dan koneksi seller marketplace yang terisolasi.",
@@ -468,7 +468,7 @@
       {
         "title": "FinPro Finance & Operations Platform",
         "category": "business",
-        "image": "./assets/portofolio/live/finpro-nhi.png",
+        "image": "./assets/portofolio/mockup/finpro.webp",
         "link": "https://finpro.nhi.co.id",
         "role": "Full-Stack Engineer",
         "description": "Platform finance dan operasional untuk chart of accounts, jurnal, budgeting, neraca, fixed asset, procurement, inventory, approval, customer, delivery, dan expense management.",
@@ -480,9 +480,23 @@
         "technologies": ["Laravel", "React", "PostgreSQL", "Workflow", "Webhook", "Audit Trail"]
       },
       {
+        "title": "Finexa Accounting Platform",
+        "category": "business",
+        "image": "./assets/portofolio/mockup/finexa.webp",
+        "link": "https://finexa.nhi.co.id",
+        "role": "Full-Stack Engineer",
+        "description": "Aplikasi pembukuan multi-perusahaan yang menghubungkan buku besar, kas dan bank, penjualan, pembelian, persediaan, manufaktur, aset tetap, pajak, serta anggaran per cabang hingga 30 laporan keuangan.",
+        "responsibilities": [
+          "Membangun onboarding penyiapan pembukuan, pengaturan perusahaan, serta menu Buku Besar, Anggaran, dan Persediaan.",
+          "Mengembangkan katalog laporan keuangan, dasbor widget, palet perintah, dan hak akses per grup dengan log aktivitas.",
+          "Menyediakan REST API, OAuth, webhook, dokumentasi API, landing bilingual, dan operasional production."
+        ],
+        "technologies": ["Laravel", "React", "TypeScript", "Inertia", "PostgreSQL", "OAuth", "Webhook"]
+      },
+      {
         "title": "Odoo Manufacturing & Warehouse Management",
         "category": "business",
-        "image": "./assets/portofolio/management server.png",
+        "image": "./assets/portofolio/mockup/manufaktur.webp",
         "link": "https://manufaktur.nhi.co.id",
         "role": "Platform & Server Engineer",
         "description": "Deployment aplikasi manufacturing dan warehouse management untuk mendukung inventory, operasional gudang, produksi, serta proses akuntansi perusahaan.",
@@ -496,7 +510,7 @@
       {
         "title": "OpenProject Delivery Platform",
         "category": "platform",
-        "image": "./assets/portofolio/live/projects-nhi.png",
+        "image": "./assets/portofolio/mockup/projects.webp",
         "link": "https://projects.nhi.co.id",
         "role": "Platform & DevOps Engineer",
         "description": "Platform kolaborasi proyek dengan work package, board, Gantt, meeting, time and cost, resource planning, email, serta realtime collaboration.",
@@ -510,7 +524,7 @@
       {
         "title": "Production Infrastructure & Server Operations",
         "category": "platform",
-        "image": "./assets/portofolio/management server.png",
+        "image": "./assets/portofolio/mockup/infra.webp",
         "link": "#",
         "role": "Platform Engineer",
         "description": "Setup dan operasional environment production untuk aplikasi marketplace, OMS, retail, finance, manufacturing, analytics, bot, messaging, dan SaaS pada beberapa server Linux.",
@@ -524,7 +538,7 @@
       {
         "title": "OMS Order Management Platform",
         "category": "commerce",
-        "image": "./assets/portofolio/live/oms-nhi.png",
+        "image": "./assets/portofolio/mockup/oms.webp",
         "link": "https://oms.nhi.co.id",
         "description": "Sistem pengelolaan pesanan dengan landing page builder, embedded form, checkout, pembayaran, invoice, pengiriman, short link, abandoned order, tindak lanjut WhatsApp, dan Meta conversion event.",
         "technologies": ["Order Management", "Checkout", "Payment Gateway", "WhatsApp", "Meta Conversion API"]
@@ -532,6 +546,7 @@
       {
         "title": "Affiliate, Metrics, Retail & Tokopedia Bot",
         "category": "commerce",
+        "image": "./assets/portofolio/mockup/affiliate.webp",
         "link": "#",
         "description": "Rangkaian sistem untuk creator dan campaign, scraping, eksekusi TikTok, analitik sosial, performa iklan, metrik livestream dan video, laporan SPG, sell-out, serta otomasi workflow pesanan.",
         "technologies": ["TikTok", "Meta Ads", "Shopee Ads", "Social Analytics", "Automation"]
@@ -539,6 +554,7 @@
       {
         "title": "Manufacturing System",
         "category": "business",
+        "image": "./assets/portofolio/mockup/manufacturing.webp",
         "link": "#",
         "description": "Sistem produksi dan gudang yang mencakup bill of materials, kebutuhan material, production order, inventory, barcode dan QR code, goods receipt, delivery order, serta integrasi Accurate, Kelola, GreatDay, dan RSLA.",
         "technologies": ["BOM", "Inventory", "Barcode/QR", "Accurate", "RSLA"]
@@ -546,6 +562,7 @@
       {
         "title": "RSLA, NICE & Career Workflows",
         "category": "business",
+        "image": "./assets/portofolio/mockup/rsla.webp",
         "link": "#",
         "description": "Workflow request dan SLA, persetujuan bertingkat, OKR/KPI/BSC, struktur organisasi, rekrutmen, tes online, onboarding, dan metrik tenaga kerja dengan integrasi Google Drive, email, serta WhatsApp.",
         "technologies": ["Workflow", "OKR/KPI", "Applicant Tracking", "Google Drive", "WhatsApp"]
@@ -553,7 +570,7 @@
       {
         "title": "Kita Berdikari & Learning Platform",
         "category": "web",
-        "image": "./assets/portofolio/live/kitaberdikari.png",
+        "image": "./assets/portofolio/mockup/kitaberdikari.webp",
         "link": "https://kitaberdikari.com",
         "description": "Platform pembelajaran dan komunitas dengan course, modul, tugas, sertifikat, mentor, membership, event, Google Meet, pencarian Algolia, pembayaran, replay, analitik, dan activity log.",
         "technologies": ["Learning Management", "Algolia", "Google Meet", "Payment", "Analytics"]
@@ -561,13 +578,15 @@
       {
         "title": "Kopdar & Workshop",
         "category": "web",
-        "link": "#",
+        "image": "./assets/portofolio/mockup/kopdar.webp",
+        "link": "https://kopdar.kitaberdikari.com",
         "description": "Aplikasi event dan komunitas berbasis Next.js untuk pendaftaran, pengalaman interaktif, peta, serta visual 3D.",
         "technologies": ["Next.js", "Event Registration", "Interactive Map", "3D"]
       },
       {
         "title": "NICE Agentic AI",
         "category": "platform",
+        "image": "./assets/portofolio/mockup/nice.webp",
         "link": "#",
         "description": "Platform RAG untuk ingestion dokumen, semantic search, riset web, dan browser automation dengan alur agentic AI.",
         "technologies": ["LangChain", "LangGraph", "OpenAI", "ChromaDB", "FastAPI", "RAG"]
@@ -575,6 +594,7 @@
       {
         "title": "WABA & WhatsApp Platform",
         "category": "platform",
+        "image": "./assets/portofolio/mockup/waba.webp",
         "link": "#",
         "description": "Inbox multi-tim untuk penugasan percakapan, routing SLA, template, media, tag, eskalasi, dan webhook WhatsApp.",
         "technologies": ["WhatsApp Business API", "OpenWA", "WPPConnect", "MongoDB", "Redis", "Webhook"]
@@ -582,6 +602,7 @@
       {
         "title": "9Router & Signal Aggregator",
         "category": "api",
+        "image": "./assets/portofolio/mockup/router9.webp",
         "link": "#",
         "description": "Gateway AI dan API dengan proxy routing, JWT, visual flow editor, dashboard Next.js, serta agregasi sinyal Discord, Telegram, dan WhatsApp dengan deduplikasi.",
         "technologies": ["AI Gateway", "JWT", "Next.js", "Discord", "Telegram", "WhatsApp"]
@@ -589,6 +610,7 @@
       {
         "title": "Automation Services",
         "category": "api",
+        "image": "./assets/portofolio/mockup/automation.webp",
         "link": "#",
         "description": "Layanan otomasi untuk Accurate finance API, Google Maps scraper, affiliate broadcast socket, notifikasi realtime, webhook, dan background worker.",
         "technologies": ["Accurate API", "Google Maps", "WebSocket", "Webhook", "Background Jobs"]
@@ -596,6 +618,7 @@
       {
         "title": "SIASN & Peta Jabatan Kejaksaan RI",
         "category": "business",
+        "image": "./assets/portofolio/mockup/siasn.webp",
         "link": "#",
         "role": "Full-Stack Developer (Remote)",
         "description": "Fitur pengelolaan SIASN, pemilihan eselon, dan peta jabatan untuk data serta struktur organisasi, dilengkapi ekspor PDF, Excel, dan DOC untuk administrasi.",
@@ -604,7 +627,7 @@
       {
         "title": "iCho & Lily Brand Website",
         "category": "web",
-        "image": "./assets/portofolio/live/icholily.jpg",
+        "image": "./assets/portofolio/mockup/icholily.webp",
         "link": "https://icholily.com",
         "description": "Website iCho & Lily untuk konten dan produk digital parenting, dengan antarmuka responsif serta fokus pada SEO dan performa halaman.",
         "technologies": ["Responsive UI", "SEO", "Content Platform"]
@@ -612,6 +635,7 @@
       {
         "title": "Caladeva Brand Website",
         "category": "web",
+        "image": "./assets/portofolio/mockup/caladeva.webp",
         "link": "#",
         "description": "Website brand dengan antarmuka responsif serta fokus pada SEO dan performa halaman.",
         "technologies": ["Responsive UI", "SEO", "Web Performance"]
@@ -619,6 +643,7 @@
       {
         "title": "DigiTiket Ticketing API",
         "category": "api",
+        "image": "./assets/portofolio/mockup/digitiket.webp",
         "link": "https://digitiket.com",
         "role": "Backend Engineer Intern",
         "description": "REST API untuk manajemen pengguna, jadwal, tiket, integrasi pembayaran, rancangan database, dan optimasi query platform ticketing.",
@@ -627,6 +652,7 @@
       {
         "title": "Website Layanan Informasi Kabupaten Ciamis",
         "category": "web",
+        "image": "./assets/portofolio/mockup/disnaker.webp",
         "link": "https://disnaker.ciamiskab.go.id/",
         "role": "Freelance Web Developer",
         "description": "Website layanan informasi publik yang responsif untuk kebutuhan pengguna dan stakeholder, termasuk pengujian, pemeliharaan, serta penyesuaian fitur.",
@@ -635,7 +661,7 @@
       {
         "title": "Web Profile - Informatics Engineering",
         "category": "web",
-        "image": "./assets/portofolio/if-uinsgd.jpg",
+        "image": "./assets/portofolio/mockup/ifuin.webp",
         "link": "https://if.uinsgd.ac.id/",
         "description": "Website profil Program Studi Teknik Informatika UIN Sunan Gunung Djati Bandung yang menyajikan informasi akademik, profil dosen, kurikulum, dan sumber daya mahasiswa.",
         "technologies": ["Laravel", "Vue.js", "MySQL", "Tailwind CSS"]
@@ -643,7 +669,7 @@
       {
         "title": "Tamam",
         "category": "game",
-        "image": "./assets/portofolio/tamam.jpg",
+        "image": "./assets/portofolio/mockup/tamam.webp",
         "link": "http://194.233.91.96:8383/",
         "description": "Game multiplayer berbasis web yang dikembangkan secara kolaboratif dengan mekanisme permainan realtime dan interaksi antarpemain.",
         "technologies": ["JavaScript", "HTML5", "CSS3", "PHP"]
@@ -651,7 +677,7 @@
       {
         "title": "Webinar Informatika",
         "category": "web",
-        "image": "./assets/portofolio/webinar.jpg",
+        "image": "./assets/portofolio/mockup/webinar.webp",
         "link": "#",
         "description": "Platform pengelolaan webinar Informatika yang mendukung registrasi peserta, penjadwalan acara, dan pengelolaan sesi online.",
         "technologies": ["Laravel", "MySQL", "Bootstrap", "JavaScript"]
@@ -659,7 +685,7 @@
       {
         "title": "Tokoku App",
         "category": "web",
-        "image": "./assets/portofolio/tokoku.jpg",
+        "image": "./assets/portofolio/mockup/tokoku.webp",
         "link": "#",
         "description": "Aplikasi e-commerce untuk mengelola operasional toko online, termasuk katalog produk, pesanan, dan interaksi pelanggan.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "Alpine.js"]
@@ -667,7 +693,7 @@
       {
         "title": "SICIVA",
         "category": "web",
-        "image": "./assets/portofolio/naturalva.png",
+        "image": "./assets/portofolio/mockup/siciva.webp",
         "link": "https://siciva.naturalva.co.id",
         "description": "Sistem inventory dan distribusi PT Naturalva Herba Indonesia untuk menyederhanakan operasional gudang serta pemantauan stok secara realtime.",
         "technologies": ["Laravel", "PostgreSQL", "Vue.js", "Tailwind CSS"]
@@ -675,7 +701,7 @@
       {
         "title": "App Naturalva",
         "category": "web",
-        "image": "./assets/portofolio/naturalva2.png",
+        "image": "./assets/portofolio/mockup/appnaturalva.webp",
         "link": "https://app.naturalva.co.id",
         "description": "Sistem pengelolaan marketplace terpusat yang mengintegrasikan TikTok Shop, Shopee, Tokopedia, dan Lazada untuk PT Naturalva Herba Indonesia.",
         "technologies": ["Laravel", "PostgreSQL", "REST API", "Tailwind CSS"]
@@ -683,7 +709,7 @@
       {
         "title": "Main Dashboard",
         "category": "web",
-        "image": "./assets/portofolio/naturalva2.png",
+        "image": "./assets/portofolio/mockup/mainnaturalva.webp",
         "link": "https://main.naturalva.co.id",
         "description": "Dashboard analitik penjualan realtime untuk business intelligence, pemantauan performa, dan pengambilan keputusan manajemen.",
         "technologies": ["Laravel", "PostgreSQL", "Chart.js", "Tailwind CSS"]
@@ -691,7 +717,7 @@
       {
         "title": "Company Profile PT Nutrahasiat International",
         "category": "web",
-        "image": "./assets/portofolio/nutrahasiat.png",
+        "image": "./assets/portofolio/mockup/nutrahasiat.webp",
         "link": "https://nutrahasiat.co.id",
         "description": "Website company profile PT Nutrahasiat International yang menampilkan produk, layanan, dan identitas brand melalui desain modern dan responsif.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "JavaScript"]
@@ -699,7 +725,7 @@
       {
         "title": "Marketplace Management Data System",
         "category": "web",
-        "image": "./assets/portofolio/app.naturalva.co.id.png",
+        "image": "./assets/portofolio/mockup/marketplace-data.webp",
         "link": "https://app.naturalva.co.id",
         "description": "Sistem pengelolaan data marketplace yang menghubungkan beberapa platform e-commerce melalui sinkronisasi API pihak ketiga.",
         "technologies": ["Laravel", "PostgreSQL", "REST API", "Vue.js", "Tailwind CSS"]
@@ -707,7 +733,7 @@
       {
         "title": "Form TikTok",
         "category": "web",
-        "image": "./assets/portofolio/form tiktok.png",
+        "image": "./assets/portofolio/mockup/formtiktok.webp",
         "link": "https://noc.nhi.co.id/form/tiktok",
         "description": "Sistem formulir dinamis untuk pengelolaan kampanye dan pengumpulan data TikTok yang terintegrasi dengan platform operasional NOC internal.",
         "technologies": ["Laravel", "JavaScript", "Tailwind CSS"]
@@ -715,7 +741,7 @@
       {
         "title": "Natcare Dashboard (Microservices)",
         "category": "web",
-        "image": "./assets/portofolio/natcare dashboard.png",
+        "image": "./assets/portofolio/mockup/natcare-dashboard.webp",
         "link": "https://natcare.naturalva.co.id",
         "description": "Dashboard customer care berbasis microservices untuk pengelolaan support, ticketing, dan pemantauan layanan secara terintegrasi.",
         "technologies": ["Laravel", "Microservices", "PostgreSQL", "Vue.js", "Tailwind CSS"]
@@ -723,7 +749,7 @@
       {
         "title": "Natcare Login",
         "category": "design",
-        "image": "./assets/portofolio/natcare login.png",
+        "image": "./assets/portofolio/mockup/natcare-login.webp",
         "link": "https://natcare.naturalva.co.id",
         "description": "Antarmuka autentikasi Natcare yang modern dan responsif dengan flow login, registrasi, dan dukungan keamanan akun.",
         "technologies": ["Laravel", "Tailwind CSS", "JavaScript"]
@@ -731,7 +757,7 @@
       {
         "title": "Natcare",
         "category": "web",
-        "image": "./assets/portofolio/natcare.png",
+        "image": "./assets/portofolio/mockup/natcare.webp",
         "link": "https://natcare.naturalva.co.id",
         "description": "Platform customer care untuk menangani workflow dukungan pelanggan, permintaan layanan, dan kolaborasi tim secara end-to-end.",
         "technologies": ["Laravel", "PostgreSQL", "Vue.js", "Tailwind CSS"]
@@ -739,7 +765,7 @@
       {
         "title": "NOC",
         "category": "api",
-        "image": "./assets/portofolio/noc.png",
+        "image": "./assets/portofolio/mockup/noc.webp",
         "link": "https://noc.nhi.co.id",
         "description": "Platform Network Operations Center yang mengintegrasikan API internal, webhook marketplace, dan pemantauan operasional realtime untuk NHI.",
         "technologies": ["Laravel", "REST API", "PostgreSQL", "JavaScript"]
@@ -747,7 +773,7 @@
       {
         "title": "Simalva Login",
         "category": "design",
-        "image": "./assets/portofolio/simalva login.png",
+        "image": "./assets/portofolio/mockup/simalva-login.webp",
         "link": "https://simalva.naturalva.co.id",
         "description": "Antarmuka login Simalva yang konsisten dengan brand, dilengkapi role-based access control dan flow autentikasi yang aman.",
         "technologies": ["Laravel", "Tailwind CSS", "JavaScript"]
@@ -755,7 +781,7 @@
       {
         "title": "Sistem Management Ads (TikTok, Google, Facebook)",
         "category": "web",
-        "image": "./assets/portofolio/simalva.co.id.png",
+        "image": "./assets/portofolio/mockup/simalva.webp",
         "link": "https://simalva.naturalva.co.id",
         "description": "Sistem pengelolaan iklan terpusat yang mengintegrasikan TikTok Ads, Google Ads, dan Facebook Ads untuk memantau performa kampanye.",
         "technologies": ["Laravel", "PostgreSQL", "TikTok API", "Google Ads API", "Facebook API"]
@@ -763,7 +789,7 @@
       {
         "title": "naturalvaherba.co.id",
         "category": "web",
-        "image": "./assets/portofolio/naturalvaherba.co.id.png",
+        "image": "./assets/portofolio/mockup/naturalvaherba.webp",
         "link": "https://naturalvaherba.co.id",
         "description": "Website korporat PT Naturalva Herba Indonesia yang menampilkan katalog produk, profil brand, dan konten yang dioptimalkan untuk SEO.",
         "technologies": ["Laravel", "MySQL", "Tailwind CSS", "JavaScript"]
@@ -771,7 +797,7 @@
       {
         "title": "NAIC & Trading Automation",
         "category": "web",
-        "image": "./assets/portofolio/naic.png",
+        "image": "./assets/portofolio/mockup/naic.webp",
         "link": "https://naic.nhi.co.id",
         "description": "Dashboard market, finance, dan PNL dengan AI Trade Planner, integrasi Bitget API, Degen Screener, RugCheck, antarmuka DeFi, serta otomasi copy-trading DEX.",
         "technologies": ["AI Trade Planner", "Bitget API", "DeFi", "DEX", "Trading Automation"]
