@@ -29,10 +29,10 @@ export default function Services({ data }: ServicesProps) {
           </p>
         </BlurFade>
 
-        <BlurFade inView delay={0.08} className="mt-12 lg:mt-16">
-          <div className="grid gap-x-10 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <article key={service.title} className="flex min-w-0 flex-col border-t border-border pt-6">
+        <div className="mt-12 grid gap-x-10 gap-y-12 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          {services.map((service, index) => (
+            <BlurFade key={service.title} inView delay={(index % 3) * 0.08} className="min-w-0">
+              <article className="flex h-full min-w-0 flex-col border-t border-border pt-6">
                 <div className="flex size-11 items-center justify-center rounded-lg border border-border bg-card">
                   <Image
                     src={assetPath(service.icon)}
@@ -62,9 +62,9 @@ export default function Services({ data }: ServicesProps) {
                   </div>
                 ) : null}
               </article>
-            ))}
-          </div>
-        </BlurFade>
+            </BlurFade>
+          ))}
+        </div>
       </div>
     </section>
   )

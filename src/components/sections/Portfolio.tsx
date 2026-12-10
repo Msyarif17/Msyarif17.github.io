@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import Image from "next/image"
-import { ArrowRight, ArrowUpRight, Check, ChevronDown, FolderKanban, X } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Check, FolderKanban, X } from "lucide-react"
 import { TechBadge, techLogos } from "@/components/ui/tech-badge"
 import { BlurFade } from "@/components/ui/blur-fade"
 import { GithubIcon } from "@/components/ui/social-icons"
@@ -50,6 +50,7 @@ export default function Portfolio({ data }: PortfolioProps) {
   const dialogRef = useRef<HTMLDivElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
   const filterSentinelRef = useRef<HTMLDivElement>(null)
+  const loadMoreRef = useRef<HTMLDivElement>(null)
   const [filterStuck, setFilterStuck] = useState(false)
 
   const filtered =
@@ -72,6 +73,19 @@ export default function Portfolio({ data }: PortfolioProps) {
     observer.observe(sentinel)
     return () => observer.disconnect()
   }, [])
+
+  useEffect(() => {
+    const sentinel = loadMoreRef.current
+    if (!sentinel) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) setVisibleCount((count) => count + 9)
+      },
+      { rootMargin: "0px 0px 600px 0px" },
+    )
+    observer.observe(sentinel)
+    return () => observer.disconnect()
+  }, [visibleCount, active])
 
   useEffect(() => {
     const syncCategory = () => {
@@ -146,11 +160,11 @@ export default function Portfolio({ data }: PortfolioProps) {
                   href={portfolio.github_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="focus-ring mt-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-highlight-ink hover:underline"
+                  className="focus-ring group mt-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-highlight-ink hover:underline"
                 >
                   <GithubIcon className="size-4" aria-hidden="true" />
                   Lihat GitHub
-                  <ArrowUpRight className="size-4" aria-hidden="true" />
+                  <ArrowUpRight className="size-4 transition-[translate] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                 </a>
               ) : null}
             </div>
@@ -185,7 +199,7 @@ export default function Portfolio({ data }: PortfolioProps) {
                       setVisibleCount(9)
                     }}
                     aria-pressed={selectedCategory}
-                    className={`focus-ring inline-flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium transition-[color,background-color,min-height,font-size] duration-200 ease-out ${filterStuck ? "lg:min-h-9 lg:text-[0.8125rem]" : ""} ${
+                    className={`focus-ring inline-flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium transition-[color,background-color,min-height,font-size,scale] duration-200 ease-out active:scale-[0.97] ${filterStuck ? "lg:min-h-9 lg:text-[0.8125rem]" : ""} ${
                       selectedCategory
                         ? "bg-foreground text-background"
                         : "text-muted-foreground hover:bg-secondary hover:text-foreground"
@@ -201,10 +215,10 @@ export default function Portfolio({ data }: PortfolioProps) {
         </div>
 
         <div className={`site-container transition-[padding] duration-200 ease-out ${filterStuck ? "lg:pt-4" : ""}`}>
-          <BlurFade inView delay={0.08} className="mt-10">
-            <div id="project-grid" className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-              {visibleProjects.map((project) => (
-                <article key={project.title} className="group min-w-0">
+          <div className="mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {visibleProjects.map((project, index) => (
+              <BlurFade key={project.title} inView delay={(index % 3) * 0.08} className="min-w-0">
+                <article className="group h-full min-w-0">
                   <button
                     type="button"
                     onClick={() => setSelected(project)}
@@ -214,7 +228,7 @@ export default function Portfolio({ data }: PortfolioProps) {
                     <div className="w-full overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-shadow duration-200 group-hover:shadow-md">
                       <ProjectVisual
                         project={project}
-                        className="aspect-video w-full object-cover object-top transition-opacity duration-200 group-hover:opacity-90"
+                        className="aspect-video w-full object-cover object-top transition-[opacity,scale] duration-300 ease-out group-hover:scale-[1.03] group-hover:opacity-90"
                       />
                     </div>
                     <div className="flex w-full flex-1 flex-col pt-4">
@@ -240,30 +254,18 @@ export default function Portfolio({ data }: PortfolioProps) {
                       </div>
                       <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-highlight-ink">
                         Lihat detail
-                        <ArrowRight className="size-4" aria-hidden="true" />
+                        <ArrowRight className="size-4 transition-[translate] duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                       </span>
                     </div>
                   </button>
                 </article>
-              ))}
-            </div>
-          </BlurFade>
-          {remaining > 0 ? (
-            <div className="mt-12 text-center">
-              <button
-                type="button"
-                onClick={() => setVisibleCount((count) => count + 9)}
-                aria-controls="project-grid"
-                className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-semibold transition-colors duration-200 hover:border-highlight-ink hover:text-highlight-ink"
-              >
-                Tampilkan {Math.min(9, remaining)} proyek lagi
-                <ChevronDown className="size-4" aria-hidden="true" />
-              </button>
-              <p aria-live="polite" className="mt-2 text-xs text-muted-foreground">
-                {visibleProjects.length} dari {filtered.length} proyek
-              </p>
-            </div>
-          ) : null}
+              </BlurFade>
+            ))}
+          </div>
+          {remaining > 0 ? <div ref={loadMoreRef} className="h-px" aria-hidden="true" /> : null}
+          <p aria-live="polite" className="sr-only">
+            {visibleProjects.length} dari {filtered.length} proyek
+          </p>
         </div>
       </section>
 
@@ -274,7 +276,7 @@ export default function Portfolio({ data }: PortfolioProps) {
             onClick={() => setSelected(null)}
             aria-hidden="true"
             tabIndex={-1}
-            className="absolute inset-0 bg-black/75"
+            className="absolute inset-0 bg-black/75 transition-opacity duration-200 starting:opacity-0"
           />
           <div
             ref={dialogRef}
@@ -282,7 +284,7 @@ export default function Portfolio({ data }: PortfolioProps) {
             aria-modal="true"
             aria-labelledby="project-dialog-title"
             aria-describedby="project-dialog-description"
-            className="portfolio-dialog relative flex max-h-[calc(100svh-1.5rem)] w-full max-w-3xl flex-col overflow-hidden rounded-xl sm:max-h-[calc(100svh-3rem)]"
+            className="portfolio-dialog relative flex max-h-[calc(100svh-1.5rem)] w-full max-w-3xl flex-col overflow-hidden rounded-xl transition-[opacity,translate,scale] duration-250 ease-out starting:translate-y-3 starting:scale-[0.98] starting:opacity-0 sm:max-h-[calc(100svh-3rem)]"
           >
             <div className="flex shrink-0 items-center justify-between border-b border-border px-5 py-3 sm:px-7">
               <p className="text-sm font-medium text-highlight-ink">
@@ -293,7 +295,7 @@ export default function Portfolio({ data }: PortfolioProps) {
                 type="button"
                 onClick={() => setSelected(null)}
                 aria-label="Tutup detail proyek"
-                className="focus-ring flex size-10 shrink-0 items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition-colors duration-200 hover:text-foreground"
+                className="focus-ring flex size-10 shrink-0 items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition duration-200 hover:text-foreground active:scale-[0.97]"
               >
                 <X className="size-4" aria-hidden="true" />
               </button>
@@ -339,10 +341,10 @@ export default function Portfolio({ data }: PortfolioProps) {
                     href={selected.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="focus-ring mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-highlight px-4 py-3 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
+                    className="focus-ring group mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-highlight px-4 py-3 text-sm font-semibold text-highlight-foreground transition duration-200 hover:bg-highlight/90 active:scale-[0.97]"
                   >
                     Buka Proyek
-                    <ArrowUpRight className="size-4" aria-hidden="true" />
+                    <ArrowUpRight className="size-4 transition-[translate] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                   </a>
                 ) : null}
               </div>

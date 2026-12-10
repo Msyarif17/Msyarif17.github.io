@@ -1,15 +1,16 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Menu, Moon, Sun, X } from "lucide-react"
+import { Briefcase, CodeXml, FolderKanban, House, Layers, Mail, Menu, MessagesSquare, Moon, Sun, UserRound, X } from "lucide-react"
 
 const navItems = [
-  { label: "Beranda", href: "#home" },
-  { label: "Tentang", href: "#about" },
-  { label: "Layanan", href: "#services" },
-  { label: "Pengalaman", href: "#resume" },
-  { label: "Proyek", href: "#portfolio" },
-  { label: "Kontak", href: "#contact" },
+  { label: "Beranda", href: "#home", icon: House },
+  { label: "Tentang", href: "#about", icon: UserRound },
+  { label: "Layanan", href: "#services", icon: Layers },
+  { label: "Pengalaman", href: "#resume", icon: Briefcase },
+  { label: "Teknologi", href: "#skills", icon: CodeXml },
+  { label: "Proyek", href: "#portfolio", icon: FolderKanban },
+  { label: "Kontak", href: "#contact", icon: Mail },
 ]
 
 const sectionIds = ["home", "about", "services", "clients", "resume", "skills", "portfolio", "contact"]
@@ -118,12 +119,13 @@ export default function Navbar() {
                   <a
                     href={item.href}
                     aria-current={isActive ? "location" : undefined}
-                    className={`focus-ring block rounded-md px-3 py-2 text-sm font-medium transition-colors duration-200 ${
+                    className={`focus-ring flex items-center gap-1.5 rounded-md px-2 py-2 text-sm xl:gap-2 xl:px-3 font-medium transition-colors duration-200 ${
                       isActive
                         ? "bg-highlight text-highlight-foreground"
                         : "text-muted-foreground hover:bg-secondary hover:text-foreground"
                     }`}
                   >
+                    <item.icon className="size-4 shrink-0" aria-hidden="true" />
                     {item.label}
                   </a>
                 </li>
@@ -136,14 +138,15 @@ export default function Navbar() {
               type="button"
               onClick={toggleTheme}
               aria-label={isDark ? "Gunakan tema terang" : "Gunakan tema gelap"}
-              className="focus-ring flex size-10 items-center justify-center rounded-lg border border-border text-muted-foreground transition-colors duration-200 hover:bg-secondary hover:text-foreground"
+              className="focus-ring flex size-10 items-center justify-center rounded-lg border border-border text-muted-foreground transition duration-200 hover:bg-secondary hover:text-foreground active:scale-[0.97]"
             >
-              {isDark ? <Sun className="size-4" aria-hidden="true" /> : <Moon className="size-4" aria-hidden="true" />}
+              {isDark ? <Sun className="size-4 animate-in fade-in spin-in-45 duration-300 motion-reduce:animate-none" aria-hidden="true" /> : <Moon className="size-4 animate-in fade-in spin-in-45 duration-300 motion-reduce:animate-none" aria-hidden="true" />}
             </button>
             <a
               href="#contact"
-              className="focus-ring rounded-lg bg-highlight px-4 py-2.5 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
+              className="focus-ring flex items-center gap-2 rounded-lg bg-highlight px-4 py-2.5 text-sm font-semibold text-highlight-foreground transition duration-200 hover:bg-highlight/90 active:scale-[0.97]"
             >
+              <MessagesSquare className="size-4" aria-hidden="true" />
               Diskusi Proyek
             </a>
           </div>
@@ -153,14 +156,14 @@ export default function Navbar() {
             onClick={() => setMobileOpen((open) => !open)}
             aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
             aria-expanded={mobileOpen}
-            className="focus-ring ml-auto flex size-11 items-center justify-center rounded-lg border border-border transition-colors duration-200 hover:bg-secondary lg:hidden"
+            className="focus-ring ml-auto flex size-11 items-center justify-center rounded-lg border border-border transition duration-200 hover:bg-secondary active:scale-[0.97] lg:hidden"
           >
-            {mobileOpen ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+            {mobileOpen ? <X className="size-5 animate-in fade-in spin-in-90 duration-200 motion-reduce:animate-none" aria-hidden="true" /> : <Menu className="size-5 animate-in fade-in spin-in-90 duration-200 motion-reduce:animate-none" aria-hidden="true" />}
           </button>
         </div>
 
         {mobileOpen ? (
-          <div className="py-4 lg:hidden">
+          <div className="py-4 transition-[opacity,translate] duration-200 ease-out starting:-translate-y-1 starting:opacity-0 lg:hidden">
             <ul className="grid gap-1">
               {navItems.map((item) => {
                 const isActive = active === item.href.slice(1)
@@ -170,10 +173,11 @@ export default function Navbar() {
                       href={item.href}
                       aria-current={isActive ? "location" : undefined}
                       onClick={() => setMobileOpen(false)}
-                      className={`focus-ring block rounded-lg px-3 py-3 text-sm font-medium transition-colors duration-200 ${
+                      className={`focus-ring flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium transition-colors duration-200 ${
                         isActive ? "bg-highlight text-highlight-foreground" : "text-muted-foreground hover:bg-secondary hover:text-foreground"
                       }`}
                     >
+                      <item.icon className="size-4 shrink-0" aria-hidden="true" />
                       {item.label}
                     </a>
                   </li>
@@ -185,15 +189,16 @@ export default function Navbar() {
                 type="button"
                 onClick={toggleTheme}
                 aria-label={isDark ? "Gunakan tema terang" : "Gunakan tema gelap"}
-                className="focus-ring flex size-11 items-center justify-center rounded-lg border border-border transition-colors duration-200 hover:bg-secondary"
+                className="focus-ring flex size-11 items-center justify-center rounded-lg border border-border transition duration-200 hover:bg-secondary active:scale-[0.97]"
               >
-                {isDark ? <Sun className="size-4" aria-hidden="true" /> : <Moon className="size-4" aria-hidden="true" />}
+                {isDark ? <Sun className="size-4 animate-in fade-in spin-in-45 duration-300 motion-reduce:animate-none" aria-hidden="true" /> : <Moon className="size-4 animate-in fade-in spin-in-45 duration-300 motion-reduce:animate-none" aria-hidden="true" />}
               </button>
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="focus-ring flex flex-1 items-center justify-center rounded-lg bg-highlight px-4 text-sm font-semibold text-highlight-foreground"
+                className="focus-ring flex flex-1 items-center justify-center gap-2 rounded-lg bg-highlight px-4 text-sm font-semibold text-highlight-foreground transition duration-200 hover:bg-highlight/90 active:scale-[0.97]"
               >
+                <MessagesSquare className="size-4" aria-hidden="true" />
                 Diskusi Proyek
               </a>
             </div>

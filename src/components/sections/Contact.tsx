@@ -52,7 +52,10 @@ export default function Contact({ data }: ContactProps) {
                   >
                     <Mail className="size-4 shrink-0 text-primary" aria-hidden="true" />
                     <span className="min-w-0 flex-1 break-all text-sm">{personal_info.contact.email}</span>
-                    <ArrowUpRight className="size-4 text-muted-foreground" aria-hidden="true" />
+                    <ArrowUpRight
+                      className="size-4 text-muted-foreground transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground"
+                      aria-hidden="true"
+                    />
                   </a>
                 </li>
                 <li>
@@ -64,7 +67,10 @@ export default function Contact({ data }: ContactProps) {
                   >
                     <Phone className="size-4 shrink-0 text-primary" aria-hidden="true" />
                     <span className="min-w-0 flex-1 text-sm">{personal_info.contact.phone}</span>
-                    <ArrowUpRight className="size-4 text-muted-foreground" aria-hidden="true" />
+                    <ArrowUpRight
+                      className="size-4 text-muted-foreground transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground"
+                      aria-hidden="true"
+                    />
                   </a>
                 </li>
                 <li className="flex items-center gap-4 py-4">
@@ -147,9 +153,9 @@ export default function Contact({ data }: ContactProps) {
                 <button
                   type="submit"
                   aria-describedby="email-form-note"
-                  className="focus-ring inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-highlight px-5 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
+                  className="focus-ring group inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-highlight px-5 text-sm font-semibold text-highlight-foreground transition duration-200 hover:bg-highlight/90 active:scale-[0.97]"
                 >
-                  <Send className="size-4" aria-hidden="true" />
+                  <Send className="size-4 transition-[translate] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                   {contact_form.form_btn_text}
                 </button>
                 <p id="email-form-note" className="text-sm leading-relaxed text-muted-foreground">

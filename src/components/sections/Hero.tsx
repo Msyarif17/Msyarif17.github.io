@@ -9,6 +9,8 @@ const socialIcons: Record<string, React.ComponentType<{ className?: string }>> =
   whatsapp: WhatsappIcon,
 }
 
+const enter = "animate-in fade-in slide-in-from-bottom-3 duration-700 ease-out fill-mode-both motion-reduce:animate-none"
+
 function assetPath(path: string) {
   return path.replace(/^\.\//, "/")
 }
@@ -35,36 +37,37 @@ export default function Hero({ data }: HeroProps) {
         />
         <div className="hero-photo-scrim absolute inset-0" aria-hidden="true" />
       </div>
+      <div className="hero-haze pointer-events-none absolute inset-0" aria-hidden="true" />
       <div className="site-container relative z-10 grid min-h-[calc(100svh-4.5rem)] items-center pt-12 pb-28 sm:pb-36 lg:pt-16">
         <div className="max-w-xl xl:max-w-2xl">
-          <h1 className="font-heading text-[clamp(3.6rem,9vw,8.5rem)] leading-[0.86] tracking-[-0.055em] text-balance">
+          <h1 className={`${enter} font-heading text-[clamp(3.6rem,9vw,8.5rem)] leading-[0.86] tracking-[-0.055em] text-balance`}>
             Muhammad
             <br />
             Syarif
           </h1>
-          <p className="mt-7 max-w-2xl text-lg font-medium leading-relaxed text-foreground sm:text-xl">
+          <p className={`${enter} mt-7 max-w-2xl text-lg font-medium leading-relaxed text-foreground delay-100 sm:text-xl`}>
             {personal_info.title}
           </p>
-          <p className="section-copy mt-4">{hero.description}</p>
+          <p className={`${enter} section-copy mt-4 delay-150`}>{hero.description}</p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className={`${enter} mt-8 flex flex-wrap gap-3 delay-200`}>
             <a
               href={hero.cta_primary.href}
-              className="focus-ring inline-flex min-h-12 items-center gap-2 rounded-lg bg-highlight px-6 text-sm font-semibold text-highlight-foreground transition-colors duration-200 hover:bg-highlight/90"
+              className="focus-ring inline-flex min-h-12 items-center gap-2 rounded-lg bg-highlight px-6 text-sm font-semibold text-highlight-foreground transition duration-200 hover:bg-highlight/90 active:scale-[0.97]"
             >
               {PrimaryIcon ? <PrimaryIcon className="size-4" aria-hidden="true" /> : null}
               {hero.cta_primary.label}
             </a>
             <a
               href={hero.cta_secondary.href}
-              className="focus-ring inline-flex min-h-12 items-center gap-2 rounded-lg border border-border bg-card px-6 text-sm font-semibold transition-colors duration-200 hover:bg-secondary"
+              className="focus-ring inline-flex min-h-12 items-center gap-2 rounded-lg border border-border bg-card px-6 text-sm font-semibold transition duration-200 hover:bg-secondary active:scale-[0.97]"
             >
               {SecondaryIcon ? <SecondaryIcon className="size-4" aria-hidden="true" /> : null}
               {hero.cta_secondary.label}
             </a>
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 border-t border-border pt-2">
+          <div className={`${enter} mt-8 flex flex-wrap items-center gap-x-6 border-t border-border pt-2 delay-300`}>
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               Terhubung
             </span>

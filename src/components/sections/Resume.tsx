@@ -60,7 +60,7 @@ export default function Resume({ data }: ResumeProps) {
                         ?.querySelectorAll<HTMLButtonElement>('[role="tab"]')[nextIndex]
                         ?.focus()
                     }}
-                    className={`focus-ring inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors duration-200 ${
+                    className={`focus-ring inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition duration-200 active:scale-[0.97] ${
                       selected
                         ? "border-foreground bg-foreground text-background"
                         : "border-border text-muted-foreground hover:bg-secondary hover:text-foreground"
@@ -75,7 +75,7 @@ export default function Resume({ data }: ResumeProps) {
           </div>
 
           <BlurFade inView delay={0.08} className="lg:pt-4">
-            <div id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabIndex={0} hidden={active !== "experience"}>
+            <div id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabIndex={0} hidden={active !== "experience"} className="transition-opacity duration-300 ease-out starting:opacity-0">
                 <ol className="border-t border-border">
                   {data.resume.experience.map((experience) => (
                     <li key={`${experience.company}-${experience.years}`} className="grid gap-3 border-b border-border py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
@@ -92,7 +92,7 @@ export default function Resume({ data }: ResumeProps) {
                 </ol>
             </div>
 
-            <div id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabIndex={0} hidden={active !== "education"}>
+            <div id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabIndex={0} hidden={active !== "education"} className="transition-opacity duration-300 ease-out starting:opacity-0">
                 <ol className="border-t border-border">
                   {data.resume.education.map((education) => (
                     <li key={`${education.school}-${education.years}`} className="grid gap-3 border-b border-border py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
@@ -108,7 +108,7 @@ export default function Resume({ data }: ResumeProps) {
                 </ol>
             </div>
 
-            <div id="panel-expertise" role="tabpanel" aria-labelledby="tab-expertise" tabIndex={0} hidden={active !== "expertise"}>
+            <div id="panel-expertise" role="tabpanel" aria-labelledby="tab-expertise" tabIndex={0} hidden={active !== "expertise"} className="transition-opacity duration-300 ease-out starting:opacity-0">
                 <ul className="grid border-l border-t border-border sm:grid-cols-2">
                   {data.achievements.map((achievement) => {
                     const Icon = dataIcons[achievement.icon]

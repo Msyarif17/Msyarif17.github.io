@@ -22,10 +22,10 @@ export default function Clients({ data }: ClientsProps) {
           <h2 className="section-title">Organisasi yang pernah bekerja sama dengan saya.</h2>
         </BlurFade>
 
-        <BlurFade inView delay={0.08} className="mt-12">
-          <ul className="grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-3">
-            {data.clients.map((client) => (
-              <li key={client.name} className="border-b border-r border-border">
+        <ul className="mt-12 grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-3">
+          {data.clients.map((client, index) => (
+            <li key={client.name} className="border-b border-r border-border">
+              <BlurFade inView delay={(index % 3) * 0.08}>
                 <a
                   href={client.link}
                   target="_blank"
@@ -43,12 +43,15 @@ export default function Clients({ data }: ClientsProps) {
                     />
                   ) : null}
                   <span className="min-w-0 flex-1 text-sm font-semibold leading-snug">{client.name}</span>
-                  <ArrowUpRight className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                  <ArrowUpRight
+                    className="size-4 shrink-0 text-muted-foreground transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground"
+                    aria-hidden="true"
+                  />
                 </a>
-              </li>
-            ))}
-          </ul>
-        </BlurFade>
+              </BlurFade>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

@@ -78,7 +78,7 @@
   --highlight: #ff5f1f;
   --highlight-foreground: #ffffff;
   --highlight-ink: #d14000;
-  --sky-ink: oklch(0.2 0.04 260);
+  --sky-ink: oklch(0.15 0.035 262);
   --sky-ink-muted: oklch(0.27 0.05 258);
   --sky-action: oklch(0.27 0.06 260);
   --sky-paper: oklch(0.985 0.006 250);
@@ -128,7 +128,11 @@
     @apply bg-background font-sans text-foreground;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
-    scrollbar-color: var(--border) transparent;
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar {
+    display: none;
   }
 
   body {
@@ -319,6 +323,10 @@
   opacity: 0.88;
 }
 
+.hero-haze {
+  background: rgb(255 255 255 / 0.24);
+}
+
 .portfolio-dialog {
   background: var(--card);
   border: 1px solid var(--border);
@@ -341,6 +349,10 @@
 @media (min-width: 1024px) {
   .hero-photo-scrim {
     display: none;
+  }
+
+  .hero-haze {
+    background: linear-gradient(to right, rgb(255 255 255 / 0.3) 30%, transparent 58%);
   }
 
   .hero-photo {
